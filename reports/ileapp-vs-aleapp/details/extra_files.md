@@ -15,6 +15,7 @@
 - `scripts/ccl_segb/ccl_segb2.py` _(expected repo-specific)_ (comparison: `None`)
 - `scripts/ccl_segb/ccl_segb_common.py` _(expected repo-specific)_ (comparison: `None`)
 - `scripts/chat_rendering.py` _(expected repo-specific)_ (comparison: `None`)
+- `scripts/content_query_reader.py` (comparison: `scripts/content_query_reader.py`)
 - `scripts/dumpstate_accountspower.py` (comparison: `scripts/dumpstate_accountspower.py`)
 - `scripts/dumpstate_logscrash.py` (comparison: `scripts/dumpstate_logscrash.py`)
 - `scripts/dumpstate_network.py` (comparison: `scripts/dumpstate_network.py`)
