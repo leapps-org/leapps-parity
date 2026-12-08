@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-01T00:32:57.762036+00:00",
+  "generated_at": "2026-12-08T00:55:15.344713+00:00",
   "baseline": "ileapp",
   "comparison": "aleapp",
   "repos": {
     "ileapp": {
       "url": "https://github.com/abrignoni/iLEAPP.git",
       "branch": "main",
-      "commit": "805d588ff6fe362b7fef0ad9ed654f13df5c33d4",
+      "commit": "2f71ac70f34615242b3198e923ff7521abc99d92",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/ileapp"
     },
     "aleapp": {
       "url": "https://github.com/abrignoni/aLEAPP.git",
       "branch": "main",
-      "commit": "3db1cb2dac696d0a37642a8e7f855234526d1fb0",
+      "commit": "bac4c024e2eb3c14c13b1f15b5c6c5988e010da2",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/aleapp"
     }
   },

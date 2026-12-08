@@ -1,15 +1,15 @@
 # LEAPP Parity Report
 
-![Parity summary](parity.1796085211.svg)
+![Parity summary](parity.1796691348.svg)
 
 ## Scan metadata
 
-- **Generated**: 2026-12-01T00:33:31.960092+00:00
+- **Generated**: 2026-12-08T00:55:48.818903+00:00
 - **Baseline**: `ileapp`
 - **Comparison**: `rleapp`
 
-- **ileapp**: `805d588ff6fe` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
-- **rleapp**: `b2c47989e829` on `main` ([https://github.com/abrignoni/RLEAPP.git](https://github.com/abrignoni/RLEAPP.git))
+- **ileapp**: `2f71ac70f346` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
+- **rleapp**: `9d1cbbfcc8b9` on `main` ([https://github.com/abrignoni/RLEAPP.git](https://github.com/abrignoni/RLEAPP.git))
 
 ## Overall counts
 
