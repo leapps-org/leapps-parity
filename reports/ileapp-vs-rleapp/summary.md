@@ -1,25 +1,25 @@
 # LEAPP Parity Report
 
-![Parity summary](parity.1796691348.svg)
+![Parity summary](parity.1797325390.svg)
 
 ## Scan metadata
 
-- **Generated**: 2026-12-08T00:55:48.818903+00:00
+- **Generated**: 2026-12-15T09:03:10.845301+00:00
 - **Baseline**: `ileapp`
 - **Comparison**: `rleapp`
 
-- **ileapp**: `2f71ac70f346` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
-- **rleapp**: `9d1cbbfcc8b9` on `main` ([https://github.com/abrignoni/RLEAPP.git](https://github.com/abrignoni/RLEAPP.git))
+- **ileapp**: `ddb0b471a99d` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
+- **rleapp**: `f2bbe23d10bd` on `main` ([https://github.com/abrignoni/RLEAPP.git](https://github.com/abrignoni/RLEAPP.git))
 
 ## Overall counts
 
 | Metric | Count |
 |---|---:|
-| Files scanned (union) | 112 |
-| Same | 54 |
+| Files scanned (union) | 114 |
+| Same | 55 |
 | Changed (logic/file) | 12 |
 | Missing from comparison | 17 |
-| Extra in comparison | 2 |
+| Extra in comparison | 3 |
 | Expected repo-specific | 27 |
 | Parse errors | 0 |
 | Import dependency gaps | 14 |
@@ -28,24 +28,24 @@
 
 | Status | Count |
 |---|---:|
-| same | 54 |
+| same | 55 |
 | logic_changed | 12 |
 | file_missing_from_comparison | 17 |
-| file_extra_in_comparison | 2 |
+| file_extra_in_comparison | 3 |
 | expected_repo_specific | 27 |
 
 ## Symbol-level summary
 
 | Status | Count |
 |---|---:|
-| symbol_missing_from_comparison | 35 |
+| symbol_missing_from_comparison | 36 |
 | symbol_extra_in_comparison | 7 |
 | signature_changed | 1 |
 | logic_changed | 35 |
 
 ## All compared files
 
-112 file(s). See [details/file_list.md](details/file_list.md).
+114 file(s). See [details/file_list.md](details/file_list.md).
 
 ## Import dependency gaps
 
@@ -84,7 +84,7 @@ Baseline files that import modules missing from the comparison repo (for example
 | `scripts/lavafuncs.py` | logic_changed | `scripts/lavafuncs.py` | `scripts/lavafuncs.py` | (13 symbol diffs)
 | `scripts/modules_to_exclude.py` | logic_changed | `scripts/modules_to_exclude.py` | `scripts/modules_to_exclude.py` |
 | `scripts/report.py` | logic_changed | `scripts/report.py` | `scripts/report.py` | (2 symbol diffs)
-| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (12 symbol diffs)
+| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (13 symbol diffs)
 | `scripts/version_info.py` | logic_changed | `scripts/version_info.py` | `scripts/version_info.py` | (1 symbol diffs)
 | `scripts/biome_stream_records.py` | file_missing_from_comparison | `scripts/biome_stream_records.py` | `—` |
 | `scripts/chromium_sync_data.py` | file_missing_from_comparison | `scripts/chromium_sync_data.py` | `—` |
@@ -174,7 +174,7 @@ Baseline files that import modules missing from the comparison repo (for example
 
 ## Extra files
 
-2 file(s). See [details/extra_files.md](details/extra_files.md).
+3 file(s). See [details/extra_files.md](details/extra_files.md).
 
 <details>
 <summary>Preview</summary>

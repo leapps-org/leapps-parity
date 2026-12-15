@@ -34,6 +34,7 @@
 | `scripts/webkit_helpers.py` | file_missing_from_comparison | `scripts/webkit_helpers.py` | `—` |
 | `scripts/webkit_media_cache.py` | file_missing_from_comparison | `scripts/webkit_media_cache.py` | `—` |
 | `scripts/html_body_text.py` | file_extra_in_comparison | `—` | `scripts/html_body_text.py` |
+| `scripts/instagram_media.py` | file_extra_in_comparison | `—` | `scripts/instagram_media.py` |
 | `scripts/meta_records.py` | file_extra_in_comparison | `—` | `scripts/meta_records.py` |
 | `leapp_functions/parsers/apple_atx.py` | expected_repo_specific | `leapp_functions/parsers/apple_atx.py` | `—` |
 | `scripts/alternate_artifacts/appInventory.py` | expected_repo_specific | `scripts/alternate_artifacts/appInventory.py` | `—` |
@@ -97,6 +98,7 @@
 | `leapp_functions/lava_launcher.py` | same | `leapp_functions/lava_launcher.py` | `leapp_functions/lava_launcher.py` |
 | `packaging/dmg_settings.py` | same | `packaging/dmg_settings.py` | `packaging/dmg_settings.py` |
 | `packaging/licenses.py` | same | `packaging/licenses.py` | `packaging/licenses.py` |
+| `packaging/windows_start.py` | same | `packaging/windows_start.py` | `packaging/windows_start.py` |
 | `scripts/artifact_report.py` | same | `scripts/artifact_report.py` | `scripts/artifact_report.py` |
 | `scripts/filetype.py` | same | `scripts/filetype.py` | `scripts/filetype.py` |
 | `scripts/filetypes/__init__.py` | same | `scripts/filetypes/__init__.py` | `scripts/filetypes/__init__.py` |

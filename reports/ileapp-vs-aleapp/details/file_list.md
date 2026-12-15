@@ -99,6 +99,7 @@
 | `leapp_functions/lava_launcher.py` | same | `leapp_functions/lava_launcher.py` | `leapp_functions/lava_launcher.py` |
 | `packaging/dmg_settings.py` | same | `packaging/dmg_settings.py` | `packaging/dmg_settings.py` |
 | `packaging/licenses.py` | same | `packaging/licenses.py` | `packaging/licenses.py` |
+| `packaging/windows_start.py` | same | `packaging/windows_start.py` | `packaging/windows_start.py` |
 | `scripts/blackboxprotobuf/__init__.py` | same | `scripts/blackboxprotobuf/__init__.py` | `scripts/blackboxprotobuf/__init__.py` |
 | `scripts/blackboxprotobuf/lib/__init__.py` | same | `scripts/blackboxprotobuf/lib/__init__.py` | `scripts/blackboxprotobuf/lib/__init__.py` |
 | `scripts/blackboxprotobuf/lib/interface.py` | same | `scripts/blackboxprotobuf/lib/interface.py` | `scripts/blackboxprotobuf/lib/interface.py` |

@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-08T00:55:48.818903+00:00",
+  "generated_at": "2026-12-15T09:03:10.845301+00:00",
   "baseline": "ileapp",
   "comparison": "rleapp",
   "repos": {
     "ileapp": {
       "url": "https://github.com/abrignoni/iLEAPP.git",
       "branch": "main",
-      "commit": "2f71ac70f34615242b3198e923ff7521abc99d92",
+      "commit": "ddb0b471a99db71380cbaf2524afa189d3b5fa44",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/ileapp"
     },
     "rleapp": {
       "url": "https://github.com/abrignoni/RLEAPP.git",
       "branch": "main",
-      "commit": "9d1cbbfcc8b9b66a09bcb2800d047c8aa2b3e933",
+      "commit": "f2bbe23d10bd3350fe426c7dcc972916a99e875a",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/rleapp"
     }
   },
   "counts": {
-    "files_total": 112,
+    "files_total": 114,
     "import_dependency_gaps": 14,
     "expected_repo_specific": 27,
-    "file_extra_in_comparison": 2,
+    "file_extra_in_comparison": 3,
     "file_missing_from_comparison": 17,
     "logic_changed": 35,
-    "same": 54,
+    "same": 55,
     "signature_changed": 1,
     "symbol_extra_in_comparison": 7,
-    "symbol_missing_from_comparison": 35
+    "symbol_missing_from_comparison": 36
   },
   "import_dependency_gaps": [
     {
@@ -604,6 +604,16 @@
       "status": "same",
       "baseline_physical": "packaging/licenses.py",
       "comparison_physical": "packaging/licenses.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
+      "logical_path": "packaging/windows_start.py",
+      "status": "same",
+      "baseline_physical": "packaging/windows_start.py",
+      "comparison_physical": "packaging/windows_start.py",
       "baseline_parse_error": null,
       "comparison_parse_error": null,
       "module_logic_changed": false,
@@ -1232,6 +1242,16 @@
       ]
     },
     {
+      "logical_path": "scripts/instagram_media.py",
+      "status": "file_extra_in_comparison",
+      "baseline_physical": null,
+      "comparison_physical": "scripts/instagram_media.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
       "logical_path": "scripts/ios_keychain.py",
       "status": "expected_repo_specific",
       "baseline_physical": "scripts/ios_keychain.py",
@@ -1472,6 +1492,12 @@
           "qualified_name": "FileSeekerItunes.__init__",
           "status": "symbol_missing_from_comparison",
           "baseline_signature": "def __init__(self, directory, data_folder, backup_type, decryption_keys)",
+          "comparison_signature": null
+        },
+        {
+          "qualified_name": "FileSeekerItunes._matching_keys",
+          "status": "symbol_missing_from_comparison",
+          "baseline_signature": "def _matching_keys(self, filepattern)",
           "comparison_signature": null
         },
         {

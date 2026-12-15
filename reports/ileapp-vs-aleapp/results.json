@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-08T00:55:15.344713+00:00",
+  "generated_at": "2026-12-15T09:02:25.656827+00:00",
   "baseline": "ileapp",
   "comparison": "aleapp",
   "repos": {
     "ileapp": {
       "url": "https://github.com/abrignoni/iLEAPP.git",
       "branch": "main",
-      "commit": "2f71ac70f34615242b3198e923ff7521abc99d92",
+      "commit": "ddb0b471a99db71380cbaf2524afa189d3b5fa44",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/ileapp"
     },
     "aleapp": {
       "url": "https://github.com/abrignoni/aLEAPP.git",
       "branch": "main",
-      "commit": "bac4c024e2eb3c14c13b1f15b5c6c5988e010da2",
+      "commit": "17122577b3f6a6d7c036c2d1a1cf9ca40ecd1e61",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/aleapp"
     }
   },
   "counts": {
-    "files_total": 130,
+    "files_total": 131,
     "import_dependency_gaps": 5,
     "expected_repo_specific": 17,
     "file_extra_in_comparison": 19,
     "file_missing_from_comparison": 9,
     "logic_changed": 23,
-    "same": 70,
+    "same": 71,
     "signature_changed": 3,
     "symbol_extra_in_comparison": 41,
-    "symbol_missing_from_comparison": 62
+    "symbol_missing_from_comparison": 63
   },
   "import_dependency_gaps": [
     {
@@ -640,6 +640,16 @@
       "status": "same",
       "baseline_physical": "packaging/licenses.py",
       "comparison_physical": "packaging/licenses.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
+      "logical_path": "packaging/windows_start.py",
+      "status": "same",
+      "baseline_physical": "packaging/windows_start.py",
+      "comparison_physical": "packaging/windows_start.py",
       "baseline_parse_error": null,
       "comparison_parse_error": null,
       "module_logic_changed": false,
@@ -1882,6 +1892,12 @@
           "qualified_name": "FileSeekerItunes.__init__",
           "status": "symbol_missing_from_comparison",
           "baseline_signature": "def __init__(self, directory, data_folder, backup_type, decryption_keys)",
+          "comparison_signature": null
+        },
+        {
+          "qualified_name": "FileSeekerItunes._matching_keys",
+          "status": "symbol_missing_from_comparison",
+          "baseline_signature": "def _matching_keys(self, filepattern)",
           "comparison_signature": null
         },
         {

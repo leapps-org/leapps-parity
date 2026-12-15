@@ -1,25 +1,25 @@
 # LEAPP Parity Report
 
-![Parity summary](parity.1796691416.svg)
+![Parity summary](parity.1797325482.svg)
 
 ## Scan metadata
 
-- **Generated**: 2026-12-08T00:56:56.672176+00:00
+- **Generated**: 2026-12-15T09:04:42.959055+00:00
 - **Baseline**: `ileapp`
 - **Comparison**: `dleapp`
 
-- **ileapp**: `2f71ac70f346` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
-- **dleapp**: `cd935b50074c` on `main` ([https://github.com/abrignoni/DLEAPP.git](https://github.com/abrignoni/DLEAPP.git))
+- **ileapp**: `ddb0b471a99d` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
+- **dleapp**: `b3c00e6f4bf5` on `main` ([https://github.com/abrignoni/DLEAPP.git](https://github.com/abrignoni/DLEAPP.git))
 
 ## Overall counts
 
 | Metric | Count |
 |---|---:|
-| Files scanned (union) | 205 |
-| Same | 59 |
+| Files scanned (union) | 207 |
+| Same | 60 |
 | Changed (logic/file) | 13 |
 | Missing from comparison | 13 |
-| Extra in comparison | 91 |
+| Extra in comparison | 92 |
 | Expected repo-specific | 29 |
 | Parse errors | 0 |
 | Import dependency gaps | 13 |
@@ -28,24 +28,24 @@
 
 | Status | Count |
 |---|---:|
-| same | 59 |
+| same | 60 |
 | logic_changed | 13 |
 | file_missing_from_comparison | 13 |
-| file_extra_in_comparison | 91 |
+| file_extra_in_comparison | 92 |
 | expected_repo_specific | 29 |
 
 ## Symbol-level summary
 
 | Status | Count |
 |---|---:|
-| symbol_missing_from_comparison | 39 |
-| symbol_extra_in_comparison | 22 |
+| symbol_missing_from_comparison | 40 |
+| symbol_extra_in_comparison | 34 |
 | signature_changed | 1 |
-| logic_changed | 35 |
+| logic_changed | 36 |
 
 ## All compared files
 
-205 file(s). See [details/file_list.md](details/file_list.md).
+207 file(s). See [details/file_list.md](details/file_list.md).
 
 ## Import dependency gaps
 
@@ -76,7 +76,7 @@ Baseline files that import modules missing from the comparison repo (for example
 | `main_entry.py` | logic_changed | `ileapp.py` | `dleapp.py` | (15 symbol diffs)
 | `scripts/unifiedlogs.py` | logic_changed | `scripts/unifiedlogs.py` | `scripts/unifiedlogs.py` | (6 symbol diffs)
 | `main_gui.py` | logic_changed | `ileappGUI.py` | `dleappGUI.py` | (1 symbol diffs)
-| `packaging/build.py` | logic_changed | `packaging/build.py` | `packaging/build.py` | (2 symbol diffs)
+| `packaging/build.py` | logic_changed | `packaging/build.py` | `packaging/build.py` | (15 symbol diffs)
 | `packaging/entrypoint.py` | logic_changed | `packaging/entrypoint.py` | `packaging/entrypoint.py` | (1 symbol diffs)
 | `scripts/context.py` | logic_changed | `scripts/context.py` | `scripts/context.py` | (9 symbol diffs)
 | `scripts/html_parts.py` | logic_changed | `scripts/html_parts.py` | `scripts/html_parts.py` |
@@ -84,7 +84,7 @@ Baseline files that import modules missing from the comparison repo (for example
 | `scripts/lavafuncs.py` | logic_changed | `scripts/lavafuncs.py` | `scripts/lavafuncs.py` | (13 symbol diffs)
 | `scripts/modules_to_exclude.py` | logic_changed | `scripts/modules_to_exclude.py` | `scripts/modules_to_exclude.py` |
 | `scripts/report.py` | logic_changed | `scripts/report.py` | `scripts/report.py` | (2 symbol diffs)
-| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (12 symbol diffs)
+| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (13 symbol diffs)
 | `scripts/version_info.py` | logic_changed | `scripts/version_info.py` | `scripts/version_info.py` | (1 symbol diffs)
 | `scripts/biome_stream_records.py` | file_missing_from_comparison | `scripts/biome_stream_records.py` | `—` |
 | `scripts/findmy_cache.py` | file_missing_from_comparison | `scripts/findmy_cache.py` | `—` |
@@ -122,25 +122,25 @@ Baseline files that import modules missing from the comparison repo (for example
 - logic changed: `crunch`
 ### `packaging/build.py`
 - module-level logic changed
+- only in dleapp: `_require_folder_build` — `def _require_folder_build() -> ...`
+- only in dleapp: `_require_tool` — `def _require_tool(name, hint) -> ...`
+- only in dleapp: `_staged_files` — `def _staged_files(root) -> ...`
+- only in dleapp: `build_deb` — `def build_deb() -> ...`
 - logic changed: `build_exe`
+- only in dleapp: `build_linux_packages` — `def build_linux_packages() -> ...`
+- only in dleapp: `build_rpm` — `def build_rpm() -> ...`
+- only in dleapp: `deb_arch` — `def deb_arch(machine=...) -> ...`
+- only in dleapp: `debian_control` — `def debian_control(version, arch, installed_kib) -> ...`
+- only in dleapp: `debian_md5sums` — `def debian_md5sums(root) -> ...`
 - logic changed: `hidden_imports`
+- only in dleapp: `linux_staging` — `def linux_staging(folder, root) -> ...`
+- logic changed: `main`
+- only in dleapp: `package_version` — `def package_version(version) -> ...`
+- only in dleapp: `rpm_spec` — `def rpm_spec(version, arch) -> ...`
 ### `packaging/entrypoint.py`
 - module-level logic changed
 - logic changed: `main`
 ### `scripts/context.py`
-- module-level logic changed
-- only in dleapp: `Context.get_app_secret` — `@@def get_app_secret(name)`
-- only in ileapp: `Context.get_apple_os_version` — `@@def get_apple_os_version(build, device_family=...)`
-- only in ileapp: `Context.get_installed_os_version` — `@@def get_installed_os_version()`
-- only in ileapp: `Context.get_keychain_path` — `@@def get_keychain_path()`
-- only in ileapp: `Context.get_metadata` — `@@def get_metadata(collection)`
-- only in ileapp: `Context.lookup_metadata` — `@@def lookup_metadata(collection, key, group=...)`
-- only in dleapp: `Context.set_app_secret` — `@@def set_app_secret(name, value)`
-- only in ileapp: `Context.set_installed_os_version` — `@@def set_installed_os_version(os_version)`
-- only in ileapp: `Context.set_keychain_path` — `@@def set_keychain_path(keychain_path)`
-### `scripts/html_parts.py`
-- module-level logic changed
-### `scripts/ilapfuncs.py`
 
 </details>
 
@@ -169,7 +169,7 @@ Baseline files that import modules missing from the comparison repo (for example
 
 ## Extra files
 
-91 file(s). See [details/extra_files.md](details/extra_files.md).
+92 file(s). See [details/extra_files.md](details/extra_files.md).
 
 <details>
 <summary>Preview</summary>

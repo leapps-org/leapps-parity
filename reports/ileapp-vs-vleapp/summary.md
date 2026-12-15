@@ -1,22 +1,22 @@
 # LEAPP Parity Report
 
-![Parity summary](parity.1796691382.svg)
+![Parity summary](parity.1797325437.svg)
 
 ## Scan metadata
 
-- **Generated**: 2026-12-08T00:56:22.659057+00:00
+- **Generated**: 2026-12-15T09:03:57.258025+00:00
 - **Baseline**: `ileapp`
 - **Comparison**: `vleapp`
 
-- **ileapp**: `2f71ac70f346` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
-- **vleapp**: `a4025e1fe6d0` on `main` ([https://github.com/abrignoni/VLEAPP.git](https://github.com/abrignoni/VLEAPP.git))
+- **ileapp**: `ddb0b471a99d` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
+- **vleapp**: `c1098719637e` on `main` ([https://github.com/abrignoni/VLEAPP.git](https://github.com/abrignoni/VLEAPP.git))
 
 ## Overall counts
 
 | Metric | Count |
 |---|---:|
-| Files scanned (union) | 117 |
-| Same | 56 |
+| Files scanned (union) | 118 |
+| Same | 57 |
 | Changed (logic/file) | 13 |
 | Missing from comparison | 14 |
 | Extra in comparison | 6 |
@@ -28,7 +28,7 @@
 
 | Status | Count |
 |---|---:|
-| same | 56 |
+| same | 57 |
 | logic_changed | 13 |
 | file_missing_from_comparison | 14 |
 | file_extra_in_comparison | 6 |
@@ -38,14 +38,14 @@
 
 | Status | Count |
 |---|---:|
-| symbol_missing_from_comparison | 36 |
-| symbol_extra_in_comparison | 11 |
+| symbol_missing_from_comparison | 37 |
+| symbol_extra_in_comparison | 23 |
 | signature_changed | 3 |
-| logic_changed | 33 |
+| logic_changed | 34 |
 
 ## All compared files
 
-117 file(s). See [details/file_list.md](details/file_list.md).
+118 file(s). See [details/file_list.md](details/file_list.md).
 
 ## Import dependency gaps
 
@@ -75,7 +75,7 @@ Baseline files that import modules missing from the comparison repo (for example
 |---|---|---|---|
 | `main_entry.py` | logic_changed | `ileapp.py` | `vleapp.py` | (6 symbol diffs)
 | `main_gui.py` | logic_changed | `ileappGUI.py` | `vleappGUI.py` | (1 symbol diffs)
-| `packaging/build.py` | logic_changed | `packaging/build.py` | `packaging/build.py` | (7 symbol diffs)
+| `packaging/build.py` | logic_changed | `packaging/build.py` | `packaging/build.py` | (20 symbol diffs)
 | `packaging/entrypoint.py` | logic_changed | `packaging/entrypoint.py` | `packaging/entrypoint.py` | (1 symbol diffs)
 | `scripts/artifact_report.py` | logic_changed | `scripts/artifact_report.py` | `scripts/artifact_report.py` | (2 symbol diffs)
 | `scripts/context.py` | logic_changed | `scripts/context.py` | `scripts/context.py` | (7 symbol diffs)
@@ -84,7 +84,7 @@ Baseline files that import modules missing from the comparison repo (for example
 | `scripts/lavafuncs.py` | logic_changed | `scripts/lavafuncs.py` | `scripts/lavafuncs.py` | (13 symbol diffs)
 | `scripts/modules_to_exclude.py` | logic_changed | `scripts/modules_to_exclude.py` | `scripts/modules_to_exclude.py` |
 | `scripts/report.py` | logic_changed | `scripts/report.py` | `scripts/report.py` | (3 symbol diffs)
-| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (16 symbol diffs)
+| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (17 symbol diffs)
 | `scripts/version_info.py` | logic_changed | `scripts/version_info.py` | `scripts/version_info.py` | (1 symbol diffs)
 | `scripts/biome_stream_records.py` | file_missing_from_comparison | `scripts/biome_stream_records.py` | `—` |
 | `scripts/findmy_cache.py` | file_missing_from_comparison | `scripts/findmy_cache.py` | `—` |
@@ -113,12 +113,25 @@ Baseline files that import modules missing from the comparison repo (for example
 - logic changed: `crunch`
 ### `packaging/build.py`
 - module-level logic changed
+- only in vleapp: `_require_folder_build` — `def _require_folder_build() -> ...`
+- only in vleapp: `_require_tool` — `def _require_tool(name, hint) -> ...`
+- only in vleapp: `_staged_files` — `def _staged_files(root) -> ...`
 - only in ileapp: `_unifiedlog_binary` — `def _unifiedlog_binary() -> ...`
+- only in vleapp: `build_deb` — `def build_deb() -> ...`
 - logic changed: `build_exe`
+- only in vleapp: `build_linux_packages` — `def build_linux_packages() -> ...`
+- only in vleapp: `build_rpm` — `def build_rpm() -> ...`
 - only in ileapp: `bundle_binaries` — `def bundle_binaries() -> ...`
 - logic changed: `bundle_datas`
 - only in ileapp: `bundled_bin_dir` — `def bundled_bin_dir() -> ...`
+- only in vleapp: `deb_arch` — `def deb_arch(machine=...) -> ...`
+- only in vleapp: `debian_control` — `def debian_control(version, arch, installed_kib) -> ...`
+- only in vleapp: `debian_md5sums` — `def debian_md5sums(root) -> ...`
 - logic changed: `hidden_imports`
+- only in vleapp: `linux_staging` — `def linux_staging(folder, root) -> ...`
+- logic changed: `main`
+- only in vleapp: `package_version` — `def package_version(version) -> ...`
+- only in vleapp: `rpm_spec` — `def rpm_spec(version, arch) -> ...`
 - logic changed: `smoke`
 ### `packaging/entrypoint.py`
 - module-level logic changed
@@ -128,19 +141,6 @@ Baseline files that import modules missing from the comparison repo (for example
 - only in ileapp: `cell_html` — `def cell_html(value, header, html_no_escape, html_multiline)`
 ### `scripts/context.py`
 - module-level logic changed
-- only in ileapp: `Context.get_apple_os_version` — `@@def get_apple_os_version(build, device_family=...)`
-- only in ileapp: `Context.get_installed_os_version` — `@@def get_installed_os_version()`
-- only in ileapp: `Context.get_keychain_path` — `@@def get_keychain_path()`
-- only in ileapp: `Context.get_metadata` — `@@def get_metadata(collection)`
-- only in ileapp: `Context.lookup_metadata` — `@@def lookup_metadata(collection, key, group=...)`
-- only in ileapp: `Context.set_installed_os_version` — `@@def set_installed_os_version(os_version)`
-- only in ileapp: `Context.set_keychain_path` — `@@def set_keychain_path(keychain_path)`
-### `scripts/html_parts.py`
-- module-level logic changed
-### `scripts/ilapfuncs.py`
-- module-level logic changed
-- only in vleapp: `_count_generator` — `def _count_generator(reader)`
-- only in ileapp: `_deserialize_nska` — `def _deserialize_nska(data)`
 
 </details>
 

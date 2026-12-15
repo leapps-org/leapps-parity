@@ -1,22 +1,22 @@
 # LEAPP Parity Report
 
-![Parity summary](parity.1796691315.svg)
+![Parity summary](parity.1797325345.svg)
 
 ## Scan metadata
 
-- **Generated**: 2026-12-08T00:55:15.344713+00:00
+- **Generated**: 2026-12-15T09:02:25.656827+00:00
 - **Baseline**: `ileapp`
 - **Comparison**: `aleapp`
 
-- **ileapp**: `2f71ac70f346` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
-- **aleapp**: `bac4c024e2eb` on `main` ([https://github.com/abrignoni/aLEAPP.git](https://github.com/abrignoni/aLEAPP.git))
+- **ileapp**: `ddb0b471a99d` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
+- **aleapp**: `17122577b3f6` on `main` ([https://github.com/abrignoni/aLEAPP.git](https://github.com/abrignoni/aLEAPP.git))
 
 ## Overall counts
 
 | Metric | Count |
 |---|---:|
-| Files scanned (union) | 130 |
-| Same | 70 |
+| Files scanned (union) | 131 |
+| Same | 71 |
 | Changed (logic/file) | 15 |
 | Missing from comparison | 9 |
 | Extra in comparison | 19 |
@@ -28,7 +28,7 @@
 
 | Status | Count |
 |---|---:|
-| same | 70 |
+| same | 71 |
 | logic_changed | 15 |
 | file_missing_from_comparison | 9 |
 | file_extra_in_comparison | 19 |
@@ -38,14 +38,14 @@
 
 | Status | Count |
 |---|---:|
-| symbol_missing_from_comparison | 62 |
+| symbol_missing_from_comparison | 63 |
 | symbol_extra_in_comparison | 41 |
 | signature_changed | 3 |
 | logic_changed | 23 |
 
 ## All compared files
 
-130 file(s). See [details/file_list.md](details/file_list.md).
+131 file(s). See [details/file_list.md](details/file_list.md).
 
 ## Import dependency gaps
 
@@ -78,7 +78,7 @@ Baseline files that import modules missing from the comparison repo (for example
 | `scripts/lavafuncs.py` | logic_changed | `scripts/lavafuncs.py` | `scripts/lavafuncs.py` | (1 symbol diffs)
 | `scripts/modules_to_exclude.py` | logic_changed | `scripts/modules_to_exclude.py` | `scripts/modules_to_exclude.py` |
 | `scripts/report.py` | logic_changed | `scripts/report.py` | `scripts/report.py` | (3 symbol diffs)
-| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (12 symbol diffs)
+| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (13 symbol diffs)
 | `scripts/version_info.py` | logic_changed | `scripts/version_info.py` | `scripts/version_info.py` |
 | `scripts/biome_stream_records.py` | file_missing_from_comparison | `scripts/biome_stream_records.py` | `—` |
 | `scripts/findmy_cache.py` | file_missing_from_comparison | `scripts/findmy_cache.py` | `—` |

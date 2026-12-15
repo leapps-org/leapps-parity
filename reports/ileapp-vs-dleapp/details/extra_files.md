@@ -52,6 +52,7 @@
 - `scripts/firefox_profiles.py` (comparison: `scripts/firefox_profiles.py`)
 - `scripts/firefox_session.py` (comparison: `scripts/firefox_session.py`)
 - `scripts/firefox_settings.py` (comparison: `scripts/firefox_settings.py`)
+- `scripts/firefox_telemetry.py` (comparison: `scripts/firefox_telemetry.py`)
 - `scripts/ios_keychain.py` _(expected repo-specific)_ (comparison: `None`)
 - `scripts/java_serialization.py` (comparison: `scripts/java_serialization.py`)
 - `scripts/ktx/ios_ktx2png.py` _(expected repo-specific)_ (comparison: `None`)

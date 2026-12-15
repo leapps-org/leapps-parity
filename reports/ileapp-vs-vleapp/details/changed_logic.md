@@ -17,12 +17,25 @@
 ### `packaging/build.py`
 
 - module-level logic changed
+- only in vleapp: `_require_folder_build` — `def _require_folder_build() -> ...`
+- only in vleapp: `_require_tool` — `def _require_tool(name, hint) -> ...`
+- only in vleapp: `_staged_files` — `def _staged_files(root) -> ...`
 - only in ileapp: `_unifiedlog_binary` — `def _unifiedlog_binary() -> ...`
+- only in vleapp: `build_deb` — `def build_deb() -> ...`
 - logic changed: `build_exe`
+- only in vleapp: `build_linux_packages` — `def build_linux_packages() -> ...`
+- only in vleapp: `build_rpm` — `def build_rpm() -> ...`
 - only in ileapp: `bundle_binaries` — `def bundle_binaries() -> ...`
 - logic changed: `bundle_datas`
 - only in ileapp: `bundled_bin_dir` — `def bundled_bin_dir() -> ...`
+- only in vleapp: `deb_arch` — `def deb_arch(machine=...) -> ...`
+- only in vleapp: `debian_control` — `def debian_control(version, arch, installed_kib) -> ...`
+- only in vleapp: `debian_md5sums` — `def debian_md5sums(root) -> ...`
 - logic changed: `hidden_imports`
+- only in vleapp: `linux_staging` — `def linux_staging(folder, root) -> ...`
+- logic changed: `main`
+- only in vleapp: `package_version` — `def package_version(version) -> ...`
+- only in vleapp: `rpm_spec` — `def rpm_spec(version, arch) -> ...`
 - logic changed: `smoke`
 
 ### `packaging/entrypoint.py`
@@ -112,6 +125,7 @@
 - module-level logic changed
 - only in ileapp: `FileSeekerItunes` — `class FileSeekerItunes`
 - only in ileapp: `FileSeekerItunes.__init__` — `def __init__(self, directory, data_folder, backup_type, decryption_keys)`
+- only in ileapp: `FileSeekerItunes._matching_keys` — `def _matching_keys(self, filepattern)`
 - only in ileapp: `FileSeekerItunes.build_files_list_from_manifest_db` — `def build_files_list_from_manifest_db(self, manifest_path)`
 - only in ileapp: `FileSeekerItunes.build_files_list_from_manifest_mbdb` — `def build_files_list_from_manifest_mbdb(self, manifest_path)`
 - only in ileapp: `FileSeekerItunes.get_root_path_from_domain` — `def get_root_path_from_domain(self, domain)`

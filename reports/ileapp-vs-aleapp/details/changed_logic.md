@@ -171,6 +171,7 @@
 - module-level logic changed
 - only in ileapp: `FileSeekerItunes` — `class FileSeekerItunes`
 - only in ileapp: `FileSeekerItunes.__init__` — `def __init__(self, directory, data_folder, backup_type, decryption_keys)`
+- only in ileapp: `FileSeekerItunes._matching_keys` — `def _matching_keys(self, filepattern)`
 - only in ileapp: `FileSeekerItunes.build_files_list_from_manifest_db` — `def build_files_list_from_manifest_db(self, manifest_path)`
 - only in ileapp: `FileSeekerItunes.build_files_list_from_manifest_mbdb` — `def build_files_list_from_manifest_mbdb(self, manifest_path)`
 - only in ileapp: `FileSeekerItunes.get_root_path_from_domain` — `def get_root_path_from_domain(self, domain)`

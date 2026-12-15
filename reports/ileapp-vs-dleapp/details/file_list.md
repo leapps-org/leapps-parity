@@ -63,6 +63,7 @@
 | `scripts/firefox_profiles.py` | file_extra_in_comparison | `—` | `scripts/firefox_profiles.py` |
 | `scripts/firefox_session.py` | file_extra_in_comparison | `—` | `scripts/firefox_session.py` |
 | `scripts/firefox_settings.py` | file_extra_in_comparison | `—` | `scripts/firefox_settings.py` |
+| `scripts/firefox_telemetry.py` | file_extra_in_comparison | `—` | `scripts/firefox_telemetry.py` |
 | `scripts/java_serialization.py` | file_extra_in_comparison | `—` | `scripts/java_serialization.py` |
 | `scripts/libedit_history.py` | file_extra_in_comparison | `—` | `scripts/libedit_history.py` |
 | `scripts/linux_links.py` | file_extra_in_comparison | `—` | `scripts/linux_links.py` |
@@ -185,6 +186,7 @@
 | `leapp_functions/lava_launcher.py` | same | `leapp_functions/lava_launcher.py` | `leapp_functions/lava_launcher.py` |
 | `packaging/dmg_settings.py` | same | `packaging/dmg_settings.py` | `packaging/dmg_settings.py` |
 | `packaging/licenses.py` | same | `packaging/licenses.py` | `packaging/licenses.py` |
+| `packaging/windows_start.py` | same | `packaging/windows_start.py` | `packaging/windows_start.py` |
 | `scripts/artifact_report.py` | same | `scripts/artifact_report.py` | `scripts/artifact_report.py` |
 | `scripts/filetype.py` | same | `scripts/filetype.py` | `scripts/filetype.py` |
 | `scripts/filetypes/__init__.py` | same | `scripts/filetypes/__init__.py` | `scripts/filetypes/__init__.py` |

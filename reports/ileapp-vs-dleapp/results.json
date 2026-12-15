@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-08T00:56:56.672176+00:00",
+  "generated_at": "2026-12-15T09:04:42.959055+00:00",
   "baseline": "ileapp",
   "comparison": "dleapp",
   "repos": {
     "ileapp": {
       "url": "https://github.com/abrignoni/iLEAPP.git",
       "branch": "main",
-      "commit": "2f71ac70f34615242b3198e923ff7521abc99d92",
+      "commit": "ddb0b471a99db71380cbaf2524afa189d3b5fa44",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/ileapp"
     },
     "dleapp": {
       "url": "https://github.com/abrignoni/DLEAPP.git",
       "branch": "main",
-      "commit": "cd935b50074c4f6319514d226c8ec754a1cf6278",
+      "commit": "b3c00e6f4bf569f8dc98b01a87df664267b0960d",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/dleapp"
     }
   },
   "counts": {
-    "files_total": 205,
+    "files_total": 207,
     "import_dependency_gaps": 13,
     "expected_repo_specific": 29,
-    "file_extra_in_comparison": 91,
+    "file_extra_in_comparison": 92,
     "file_missing_from_comparison": 13,
-    "logic_changed": 35,
-    "same": 59,
+    "logic_changed": 36,
+    "same": 60,
     "signature_changed": 1,
-    "symbol_extra_in_comparison": 22,
-    "symbol_missing_from_comparison": 39
+    "symbol_extra_in_comparison": 34,
+    "symbol_missing_from_comparison": 40
   },
   "import_dependency_gaps": [
     {
@@ -577,16 +577,94 @@
       "module_logic_changed": true,
       "symbol_diffs": [
         {
+          "qualified_name": "_require_folder_build",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def _require_folder_build() -> ..."
+        },
+        {
+          "qualified_name": "_require_tool",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def _require_tool(name, hint) -> ..."
+        },
+        {
+          "qualified_name": "_staged_files",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def _staged_files(root) -> ..."
+        },
+        {
+          "qualified_name": "build_deb",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def build_deb() -> ..."
+        },
+        {
           "qualified_name": "build_exe",
           "status": "logic_changed",
           "baseline_signature": "def build_exe(onefile, clean_first) -> ...",
           "comparison_signature": "def build_exe(onefile, clean_first) -> ..."
         },
         {
+          "qualified_name": "build_linux_packages",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def build_linux_packages() -> ..."
+        },
+        {
+          "qualified_name": "build_rpm",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def build_rpm() -> ..."
+        },
+        {
+          "qualified_name": "deb_arch",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def deb_arch(machine=...) -> ..."
+        },
+        {
+          "qualified_name": "debian_control",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def debian_control(version, arch, installed_kib) -> ..."
+        },
+        {
+          "qualified_name": "debian_md5sums",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def debian_md5sums(root) -> ..."
+        },
+        {
           "qualified_name": "hidden_imports",
           "status": "logic_changed",
           "baseline_signature": "def hidden_imports() -> ...",
           "comparison_signature": "def hidden_imports() -> ..."
+        },
+        {
+          "qualified_name": "linux_staging",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def linux_staging(folder, root) -> ..."
+        },
+        {
+          "qualified_name": "main",
+          "status": "logic_changed",
+          "baseline_signature": "def main(argv=...) -> ...",
+          "comparison_signature": "def main(argv=...) -> ..."
+        },
+        {
+          "qualified_name": "package_version",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def package_version(version) -> ..."
+        },
+        {
+          "qualified_name": "rpm_spec",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def rpm_spec(version, arch) -> ..."
         }
       ]
     },
@@ -622,6 +700,16 @@
       "status": "same",
       "baseline_physical": "packaging/licenses.py",
       "comparison_physical": "packaging/licenses.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
+      "logical_path": "packaging/windows_start.py",
+      "status": "same",
+      "baseline_physical": "packaging/windows_start.py",
+      "comparison_physical": "packaging/windows_start.py",
       "baseline_parse_error": null,
       "comparison_parse_error": null,
       "module_logic_changed": false,
@@ -1373,6 +1461,16 @@
       "symbol_diffs": []
     },
     {
+      "logical_path": "scripts/firefox_telemetry.py",
+      "status": "file_extra_in_comparison",
+      "baseline_physical": null,
+      "comparison_physical": "scripts/firefox_telemetry.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
       "logical_path": "scripts/hive_parser.py",
       "status": "file_missing_from_comparison",
       "baseline_physical": "scripts/hive_parser.py",
@@ -2044,6 +2142,12 @@
           "qualified_name": "FileSeekerItunes.__init__",
           "status": "symbol_missing_from_comparison",
           "baseline_signature": "def __init__(self, directory, data_folder, backup_type, decryption_keys)",
+          "comparison_signature": null
+        },
+        {
+          "qualified_name": "FileSeekerItunes._matching_keys",
+          "status": "symbol_missing_from_comparison",
+          "baseline_signature": "def _matching_keys(self, filepattern)",
           "comparison_signature": null
         },
         {
