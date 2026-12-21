@@ -115,6 +115,7 @@
 | `scripts/html_safe.py` | same | `scripts/html_safe.py` | `scripts/html_safe.py` |
 | `scripts/plugin_loader.py` | same | `scripts/plugin_loader.py` | `scripts/plugin_loader.py` |
 | `scripts/raw_image.py` | same | `scripts/raw_image.py` | `scripts/raw_image.py` |
+| `scripts/sqlite_journal.py` | same | `scripts/sqlite_journal.py` | `scripts/sqlite_journal.py` |
 | `scripts/sqlite_wal.py` | same | `scripts/sqlite_wal.py` | `scripts/sqlite_wal.py` |
 | `scripts/vendor/ewfprobe.py` | same | `scripts/vendor/ewfprobe.py` | `scripts/vendor/ewfprobe.py` |
 | `scripts/vendor/qnxprobe.py` | same | `scripts/vendor/qnxprobe.py` | `scripts/vendor/qnxprobe.py` |

@@ -96,7 +96,6 @@
 ### `scripts/lavafuncs.py`
 
 - module-level logic changed
-- logic changed: `_prepare_datetime_value`
 - logic changed: `lava_add_module`
 - logic changed: `lava_create_sqlite_table`
 - logic changed: `lava_finalize_output`

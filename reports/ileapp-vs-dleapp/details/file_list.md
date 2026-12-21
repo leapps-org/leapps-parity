@@ -205,6 +205,7 @@
 | `scripts/raw_image.py` | same | `scripts/raw_image.py` | `scripts/raw_image.py` |
 | `scripts/snss_parser.py` | same | `scripts/snss_parser.py` | `scripts/snss_parser.py` |
 | `scripts/sqlcipher_decrypt.py` | same | `scripts/sqlcipher_decrypt.py` | `scripts/sqlcipher_decrypt.py` |
+| `scripts/sqlite_journal.py` | same | `scripts/sqlite_journal.py` | `scripts/sqlite_journal.py` |
 | `scripts/sqlite_wal.py` | same | `scripts/sqlite_wal.py` | `scripts/sqlite_wal.py` |
 | `scripts/vendor/ccl/__init__.py` | same | `scripts/vendor/ccl/__init__.py` | `scripts/vendor/ccl/__init__.py` |
 | `scripts/vendor/ccl/ccl_leveldb.py` | same | `scripts/vendor/ccl/ccl_leveldb.py` | `scripts/vendor/ccl/ccl_leveldb.py` |

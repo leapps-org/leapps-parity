@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-15T09:03:57.258025+00:00",
+  "generated_at": "2026-12-21T20:33:17.195094+00:00",
   "baseline": "ileapp",
   "comparison": "vleapp",
   "repos": {
     "ileapp": {
       "url": "https://github.com/abrignoni/iLEAPP.git",
       "branch": "main",
-      "commit": "ddb0b471a99db71380cbaf2524afa189d3b5fa44",
+      "commit": "5a65d49a1f1d6dae0e959120e461d2f7d673abfb",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/ileapp"
     },
     "vleapp": {
       "url": "https://github.com/abrignoni/VLEAPP.git",
       "branch": "main",
-      "commit": "c1098719637e76ec66fad3b146c9e9dfff7c46a4",
+      "commit": "0c160bcfec8acdc408d0225a9c8be853075c903a",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/vleapp"
     }
   },
   "counts": {
-    "files_total": 118,
+    "files_total": 119,
     "import_dependency_gaps": 13,
     "expected_repo_specific": 28,
     "file_extra_in_comparison": 6,
     "file_missing_from_comparison": 14,
-    "logic_changed": 34,
-    "same": 57,
+    "logic_changed": 33,
+    "same": 58,
     "signature_changed": 3,
     "symbol_extra_in_comparison": 23,
     "symbol_missing_from_comparison": 37
@@ -1334,12 +1334,6 @@
       "module_logic_changed": true,
       "symbol_diffs": [
         {
-          "qualified_name": "_prepare_datetime_value",
-          "status": "logic_changed",
-          "baseline_signature": "def _prepare_datetime_value(value)",
-          "comparison_signature": "def _prepare_datetime_value(value)"
-        },
-        {
           "qualified_name": "lava_add_module",
           "status": "logic_changed",
           "baseline_signature": "def lava_add_module(module_name, module_status, file_count=..., artifact_name=...)",
@@ -1670,6 +1664,16 @@
       "status": "expected_repo_specific",
       "baseline_physical": "scripts/sqlcipher_decrypt.py",
       "comparison_physical": null,
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
+      "logical_path": "scripts/sqlite_journal.py",
+      "status": "same",
+      "baseline_physical": "scripts/sqlite_journal.py",
+      "comparison_physical": "scripts/sqlite_journal.py",
       "baseline_parse_error": null,
       "comparison_parse_error": null,
       "module_logic_changed": false,

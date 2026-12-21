@@ -1,25 +1,25 @@
 # LEAPP Parity Report
 
-![Parity summary](parity.1797325345.svg)
+![Parity summary](parity.1797885095.svg)
 
 ## Scan metadata
 
-- **Generated**: 2026-12-15T09:02:25.656827+00:00
+- **Generated**: 2026-12-21T20:31:35.665545+00:00
 - **Baseline**: `ileapp`
 - **Comparison**: `aleapp`
 
-- **ileapp**: `ddb0b471a99d` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
-- **aleapp**: `17122577b3f6` on `main` ([https://github.com/abrignoni/aLEAPP.git](https://github.com/abrignoni/aLEAPP.git))
+- **ileapp**: `5a65d49a1f1d` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
+- **aleapp**: `15e19d88e946` on `main` ([https://github.com/abrignoni/aLEAPP.git](https://github.com/abrignoni/aLEAPP.git))
 
 ## Overall counts
 
 | Metric | Count |
 |---|---:|
-| Files scanned (union) | 131 |
-| Same | 71 |
-| Changed (logic/file) | 15 |
+| Files scanned (union) | 169 |
+| Same | 73 |
+| Changed (logic/file) | 14 |
 | Missing from comparison | 9 |
-| Extra in comparison | 19 |
+| Extra in comparison | 56 |
 | Expected repo-specific | 17 |
 | Parse errors | 0 |
 | Import dependency gaps | 5 |
@@ -28,10 +28,10 @@
 
 | Status | Count |
 |---|---:|
-| same | 71 |
-| logic_changed | 15 |
+| same | 73 |
+| logic_changed | 14 |
 | file_missing_from_comparison | 9 |
-| file_extra_in_comparison | 19 |
+| file_extra_in_comparison | 56 |
 | expected_repo_specific | 17 |
 
 ## Symbol-level summary
@@ -40,12 +40,12 @@
 |---|---:|
 | symbol_missing_from_comparison | 63 |
 | symbol_extra_in_comparison | 41 |
-| signature_changed | 3 |
-| logic_changed | 23 |
+| signature_changed | 4 |
+| logic_changed | 22 |
 
 ## All compared files
 
-131 file(s). See [details/file_list.md](details/file_list.md).
+169 file(s). See [details/file_list.md](details/file_list.md).
 
 ## Import dependency gaps
 
@@ -75,20 +75,20 @@ Baseline files that import modules missing from the comparison repo (for example
 | `scripts/context.py` | logic_changed | `scripts/context.py` | `scripts/context.py` | (7 symbol diffs)
 | `scripts/html_parts.py` | logic_changed | `scripts/html_parts.py` | `scripts/html_parts.py` |
 | `scripts/ilapfuncs.py` | logic_changed | `scripts/ilapfuncs.py` | `scripts/ilapfuncs.py` | (47 symbol diffs)
-| `scripts/lavafuncs.py` | logic_changed | `scripts/lavafuncs.py` | `scripts/lavafuncs.py` | (1 symbol diffs)
 | `scripts/modules_to_exclude.py` | logic_changed | `scripts/modules_to_exclude.py` | `scripts/modules_to_exclude.py` |
 | `scripts/report.py` | logic_changed | `scripts/report.py` | `scripts/report.py` | (3 symbol diffs)
-| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (13 symbol diffs)
+| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (14 symbol diffs)
 | `scripts/version_info.py` | logic_changed | `scripts/version_info.py` | `scripts/version_info.py` |
 | `scripts/biome_stream_records.py` | file_missing_from_comparison | `scripts/biome_stream_records.py` | `—` |
 | `scripts/findmy_cache.py` | file_missing_from_comparison | `scripts/findmy_cache.py` | `—` |
 | `scripts/bluetooth_le_wal.py` | file_missing_from_comparison | `scripts/bluetooth_le_wal.py` | `—` |
 | `scripts/life360_common.py` | file_missing_from_comparison | `scripts/life360_common.py` | `—` |
 | `scripts/life360_recovery.py` | file_missing_from_comparison | `scripts/life360_recovery.py` | `—` |
+| `scripts/log_filter.py` | file_missing_from_comparison | `scripts/log_filter.py` | `—` |
 
 ## Changed logic files
 
-15 file(s). See [details/changed_logic.md](details/changed_logic.md).
+14 file(s). See [details/changed_logic.md](details/changed_logic.md).
 
 <details>
 <summary>Preview</summary>
@@ -157,31 +157,31 @@ Baseline files that import modules missing from the comparison repo (for example
 
 ## Extra files
 
-19 file(s). See [details/extra_files.md](details/extra_files.md).
+56 file(s). See [details/extra_files.md](details/extra_files.md).
 
 <details>
 <summary>Preview</summary>
 
 - `leapp_functions/parsers/apple_atx.py` _(expected repo-specific)_ (comparison: `None`)
 - `scripts/android_boot_reason.py` (comparison: `scripts/android_boot_reason.py`)
-- `scripts/android_recovery_history.py` (comparison: `scripts/android_recovery_history.py`)
-- `scripts/android_setup_flags.py` (comparison: `scripts/android_setup_flags.py`)
-- `scripts/ccl/ccl_android_fcm_queued_messages.py` (comparison: `scripts/ccl/ccl_android_fcm_queued_messages.py`)
-- `scripts/ccl/ccl_bplist.py` _(expected repo-specific)_ (comparison: `None`)
-- `scripts/ccl/ccl_protobuff.py` (comparison: `scripts/ccl/ccl_protobuff.py`)
-- `scripts/ccl/ccl_segb1.py` _(expected repo-specific)_ (comparison: `None`)
-- `scripts/ccl/ccl_segb2.py` _(expected repo-specific)_ (comparison: `None`)
-- `scripts/ccl_segb/__init__.py` _(expected repo-specific)_ (comparison: `None`)
-- `scripts/ccl_segb/ccl_segb.py` _(expected repo-specific)_ (comparison: `None`)
-- `scripts/ccl_segb/ccl_segb1.py` _(expected repo-specific)_ (comparison: `None`)
-- `scripts/ccl_segb/ccl_segb2.py` _(expected repo-specific)_ (comparison: `None`)
-- `scripts/ccl_segb/ccl_segb_common.py` _(expected repo-specific)_ (comparison: `None`)
-- `scripts/chat_rendering.py` _(expected repo-specific)_ (comparison: `None`)
-- `scripts/content_query_reader.py` (comparison: `scripts/content_query_reader.py`)
-- `scripts/dumpstate_accountspower.py` (comparison: `scripts/dumpstate_accountspower.py`)
-- `scripts/dumpstate_logscrash.py` (comparison: `scripts/dumpstate_logscrash.py`)
-- `scripts/dumpstate_network.py` (comparison: `scripts/dumpstate_network.py`)
-- `scripts/dumpstate_permissions.py` (comparison: `scripts/dumpstate_permissions.py`)
+- `scripts/android_memory/__init__.py` (comparison: `scripts/android_memory/__init__.py`)
+- `scripts/android_memory/app_search_index.py` (comparison: `scripts/android_memory/app_search_index.py`)
+- `scripts/android_memory/artifact_parsers.py` (comparison: `scripts/android_memory/artifact_parsers.py`)
+- `scripts/android_memory/boot_records.py` (comparison: `scripts/android_memory/boot_records.py`)
+- `scripts/android_memory/browser_memory.py` (comparison: `scripts/android_memory/browser_memory.py`)
+- `scripts/android_memory/clipboard.py` (comparison: `scripts/android_memory/clipboard.py`)
+- `scripts/android_memory/dentry_names.py` (comparison: `scripts/android_memory/dentry_names.py`)
+- `scripts/android_memory/fcm_messages.py` (comparison: `scripts/android_memory/fcm_messages.py`)
+- `scripts/android_memory/inode_cache.py` (comparison: `scripts/android_memory/inode_cache.py`)
+- `scripts/android_memory/instagram_pending.py` (comparison: `scripts/android_memory/instagram_pending.py`)
+- `scripts/android_memory/installed_apps.py` (comparison: `scripts/android_memory/installed_apps.py`)
+- `scripts/android_memory/java_serial.py` (comparison: `scripts/android_memory/java_serial.py`)
+- `scripts/android_memory/kernel_log.py` (comparison: `scripts/android_memory/kernel_log.py`)
+- `scripts/android_memory/kernel_mm.py` (comparison: `scripts/android_memory/kernel_mm.py`)
+- `scripts/android_memory/kernel_procs.py` (comparison: `scripts/android_memory/kernel_procs.py`)
+- `scripts/android_memory/leveldb.py` (comparison: `scripts/android_memory/leveldb.py`)
+- `scripts/android_memory/logd_records.py` (comparison: `scripts/android_memory/logd_records.py`)
+- `scripts/android_memory/media_carve.py` (comparison: `scripts/android_memory/media_carve.py`)
 
 </details>
 
@@ -202,4 +202,4 @@ _None._
 
 ## Signature changes
 
-3 symbol(s). See [details/signature_changes.md](details/signature_changes.md).
+4 symbol(s). See [details/signature_changes.md](details/signature_changes.md).

@@ -152,11 +152,6 @@
 - only in ileapp: `webkit_timestampsconv` — `def webkit_timestampsconv(webkittime)`
 - only in ileapp: `write_lava_only_log` — `def write_lava_only_log()`
 
-### `scripts/lavafuncs.py`
-
-- module-level logic changed
-- logic changed: `_prepare_datetime_value`
-
 ### `scripts/modules_to_exclude.py`
 
 - module-level logic changed

@@ -116,6 +116,7 @@
 | `scripts/html_safe.py` | same | `scripts/html_safe.py` | `scripts/html_safe.py` |
 | `scripts/plugin_loader.py` | same | `scripts/plugin_loader.py` | `scripts/plugin_loader.py` |
 | `scripts/raw_image.py` | same | `scripts/raw_image.py` | `scripts/raw_image.py` |
+| `scripts/sqlite_journal.py` | same | `scripts/sqlite_journal.py` | `scripts/sqlite_journal.py` |
 | `scripts/sqlite_wal.py` | same | `scripts/sqlite_wal.py` | `scripts/sqlite_wal.py` |
 | `scripts/vendor/ccl/__init__.py` | same | `scripts/vendor/ccl/__init__.py` | `scripts/vendor/ccl/__init__.py` |
 | `scripts/vendor/ccl/ccl_leveldb.py` | same | `scripts/vendor/ccl/ccl_leveldb.py` | `scripts/vendor/ccl/ccl_leveldb.py` |

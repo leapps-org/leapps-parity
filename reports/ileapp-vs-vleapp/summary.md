@@ -1,22 +1,22 @@
 # LEAPP Parity Report
 
-![Parity summary](parity.1797325437.svg)
+![Parity summary](parity.1797885197.svg)
 
 ## Scan metadata
 
-- **Generated**: 2026-12-15T09:03:57.258025+00:00
+- **Generated**: 2026-12-21T20:33:17.195094+00:00
 - **Baseline**: `ileapp`
 - **Comparison**: `vleapp`
 
-- **ileapp**: `ddb0b471a99d` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
-- **vleapp**: `c1098719637e` on `main` ([https://github.com/abrignoni/VLEAPP.git](https://github.com/abrignoni/VLEAPP.git))
+- **ileapp**: `5a65d49a1f1d` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
+- **vleapp**: `0c160bcfec8a` on `main` ([https://github.com/abrignoni/VLEAPP.git](https://github.com/abrignoni/VLEAPP.git))
 
 ## Overall counts
 
 | Metric | Count |
 |---|---:|
-| Files scanned (union) | 118 |
-| Same | 57 |
+| Files scanned (union) | 119 |
+| Same | 58 |
 | Changed (logic/file) | 13 |
 | Missing from comparison | 14 |
 | Extra in comparison | 6 |
@@ -28,7 +28,7 @@
 
 | Status | Count |
 |---|---:|
-| same | 57 |
+| same | 58 |
 | logic_changed | 13 |
 | file_missing_from_comparison | 14 |
 | file_extra_in_comparison | 6 |
@@ -41,11 +41,11 @@
 | symbol_missing_from_comparison | 37 |
 | symbol_extra_in_comparison | 23 |
 | signature_changed | 3 |
-| logic_changed | 34 |
+| logic_changed | 33 |
 
 ## All compared files
 
-118 file(s). See [details/file_list.md](details/file_list.md).
+119 file(s). See [details/file_list.md](details/file_list.md).
 
 ## Import dependency gaps
 
@@ -81,7 +81,7 @@ Baseline files that import modules missing from the comparison repo (for example
 | `scripts/context.py` | logic_changed | `scripts/context.py` | `scripts/context.py` | (7 symbol diffs)
 | `scripts/html_parts.py` | logic_changed | `scripts/html_parts.py` | `scripts/html_parts.py` |
 | `scripts/ilapfuncs.py` | logic_changed | `scripts/ilapfuncs.py` | `scripts/ilapfuncs.py` | (26 symbol diffs)
-| `scripts/lavafuncs.py` | logic_changed | `scripts/lavafuncs.py` | `scripts/lavafuncs.py` | (13 symbol diffs)
+| `scripts/lavafuncs.py` | logic_changed | `scripts/lavafuncs.py` | `scripts/lavafuncs.py` | (12 symbol diffs)
 | `scripts/modules_to_exclude.py` | logic_changed | `scripts/modules_to_exclude.py` | `scripts/modules_to_exclude.py` |
 | `scripts/report.py` | logic_changed | `scripts/report.py` | `scripts/report.py` | (3 symbol diffs)
 | `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (17 symbol diffs)

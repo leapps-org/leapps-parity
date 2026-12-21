@@ -20,3 +20,10 @@
 |:---|:---|
 | Baseline | `def generate_report(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, casedata, profile_filename, icons, lava_only, stopped_note=...)` |
 | Comparison | `def generate_report(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, casedata, profile_filename, icons, stopped_note=...)` |
+
+### `scripts/search_files.py` — `_NameGroup.__init__`
+
+| | Signature |
+|:---|:---|
+| Baseline | `def __init__(self, positions, targets, originals=...)` |
+| Comparison | `def __init__(self, positions, strings, originals=...)` |
