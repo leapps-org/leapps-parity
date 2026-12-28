@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-21T20:31:35.665545+00:00",
+  "generated_at": "2026-12-28T21:46:30.251130+00:00",
   "baseline": "ileapp",
   "comparison": "aleapp",
   "repos": {
     "ileapp": {
       "url": "https://github.com/abrignoni/iLEAPP.git",
       "branch": "main",
-      "commit": "5a65d49a1f1d6dae0e959120e461d2f7d673abfb",
+      "commit": "f2f646cb46c2396d0cee88c4d30ed2c156ec9b21",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/ileapp"
     },
     "aleapp": {
       "url": "https://github.com/abrignoni/aLEAPP.git",
       "branch": "main",
-      "commit": "15e19d88e94667675aea38ee1224daa7a2504900",
+      "commit": "006a7d2405cb4f7c54439e4cb99e974a04250594",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/aleapp"
     }
   },
   "counts": {
-    "files_total": 169,
+    "files_total": 173,
     "import_dependency_gaps": 5,
     "expected_repo_specific": 17,
     "file_extra_in_comparison": 56,
-    "file_missing_from_comparison": 9,
-    "logic_changed": 22,
+    "file_missing_from_comparison": 11,
+    "logic_changed": 26,
     "same": 73,
-    "signature_changed": 4,
-    "symbol_extra_in_comparison": 41,
-    "symbol_missing_from_comparison": 63
+    "signature_changed": 5,
+    "symbol_extra_in_comparison": 42,
+    "symbol_missing_from_comparison": 64
   },
   "import_dependency_gaps": [
     {
@@ -212,6 +212,16 @@
       "symbol_diffs": []
     },
     {
+      "logical_path": "leapp_functions/app/gui/scale.py",
+      "status": "same",
+      "baseline_physical": "leapp_functions/app/gui/scale.py",
+      "comparison_physical": "leapp_functions/app/gui/scale.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
       "logical_path": "leapp_functions/app/gui/settings.py",
       "status": "same",
       "baseline_physical": "leapp_functions/app/gui/settings.py",
@@ -266,6 +276,16 @@
       "status": "same",
       "baseline_physical": "leapp_functions/app/gui/window_area.py",
       "comparison_physical": "leapp_functions/app/gui/window_area.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
+      "logical_path": "leapp_functions/app/heic_check.py",
+      "status": "same",
+      "baseline_physical": "leapp_functions/app/heic_check.py",
+      "comparison_physical": "leapp_functions/app/heic_check.py",
       "baseline_parse_error": null,
       "comparison_parse_error": null,
       "module_logic_changed": false,
@@ -2038,6 +2058,12 @@
           "comparison_signature": null
         },
         {
+          "qualified_name": "kmlgen",
+          "status": "signature_changed",
+          "baseline_signature": "def kmlgen(report_folder, kmlactivity, data_list, data_headers, kml_columns=...)",
+          "comparison_signature": "def kmlgen(report_folder, kmlactivity, data_list, data_headers)"
+        },
+        {
           "qualified_name": "lava_only_info",
           "status": "symbol_missing_from_comparison",
           "baseline_signature": "def lava_only_info(category, artifact_name, table_name, records)",
@@ -2168,6 +2194,16 @@
       "symbol_diffs": []
     },
     {
+      "logical_path": "scripts/photos_library.py",
+      "status": "file_missing_from_comparison",
+      "baseline_physical": "scripts/photos_library.py",
+      "comparison_physical": null,
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
       "logical_path": "scripts/plugin_loader.py",
       "status": "same",
       "baseline_physical": "scripts/plugin_loader.py",
@@ -2189,13 +2225,26 @@
     },
     {
       "logical_path": "scripts/raw_image.py",
-      "status": "same",
+      "status": "logic_changed",
       "baseline_physical": "scripts/raw_image.py",
       "comparison_physical": "scripts/raw_image.py",
       "baseline_parse_error": null,
       "comparison_parse_error": null,
-      "module_logic_changed": false,
-      "symbol_diffs": []
+      "module_logic_changed": true,
+      "symbol_diffs": [
+        {
+          "qualified_name": "FileSeekerRaw._is_locked_volume",
+          "status": "symbol_missing_from_comparison",
+          "baseline_signature": "@@def _is_locked_volume(walker, node)",
+          "comparison_signature": null
+        },
+        {
+          "qualified_name": "FileSeekerRaw._walk",
+          "status": "logic_changed",
+          "baseline_signature": "def _walk(self, walker, prefix)",
+          "comparison_signature": "def _walk(self, walker, prefix)"
+        }
+      ]
     },
     {
       "logical_path": "scripts/realm_parser.py",
@@ -2219,14 +2268,14 @@
         {
           "qualified_name": "create_index_html",
           "status": "signature_changed",
-          "baseline_signature": "def create_index_html(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, nav_list_data, casedata, profile_filename, lava_only, stopped_note=...)",
-          "comparison_signature": "def create_index_html(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, nav_list_data, casedata, profile_filename, stopped_note=...)"
+          "baseline_signature": "def create_index_html(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, nav_list_data, casedata, profile_filename, lava_only, stopped_note=..., losses=...)",
+          "comparison_signature": "def create_index_html(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, nav_list_data, casedata, profile_filename, stopped_note=..., losses=...)"
         },
         {
           "qualified_name": "generate_report",
           "status": "signature_changed",
-          "baseline_signature": "def generate_report(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, casedata, profile_filename, icons, lava_only, stopped_note=...)",
-          "comparison_signature": "def generate_report(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, casedata, profile_filename, icons, stopped_note=...)"
+          "baseline_signature": "def generate_report(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, casedata, profile_filename, icons, lava_only, stopped_note=..., losses=...)",
+          "comparison_signature": "def generate_report(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, casedata, profile_filename, icons, stopped_note=..., losses=...)"
         },
         {
           "qualified_name": "processed_files_tab_content",
@@ -2245,6 +2294,18 @@
       "comparison_parse_error": null,
       "module_logic_changed": true,
       "symbol_diffs": [
+        {
+          "qualified_name": "FileSeekerBase.__init__",
+          "status": "logic_changed",
+          "baseline_signature": "def __init__(self)",
+          "comparison_signature": "def __init__(self)"
+        },
+        {
+          "qualified_name": "FileSeekerBase.losses",
+          "status": "logic_changed",
+          "baseline_signature": "@@def losses(self)",
+          "comparison_signature": "@@def losses(self)"
+        },
         {
           "qualified_name": "FileSeekerItunes",
           "status": "symbol_missing_from_comparison",
@@ -2353,13 +2414,26 @@
     },
     {
       "logical_path": "scripts/snss_parser.py",
-      "status": "same",
+      "status": "logic_changed",
       "baseline_physical": "scripts/snss_parser.py",
       "comparison_physical": "scripts/snss_parser.py",
       "baseline_parse_error": null,
       "comparison_parse_error": null,
-      "module_logic_changed": false,
-      "symbol_diffs": []
+      "module_logic_changed": true,
+      "symbol_diffs": [
+        {
+          "qualified_name": "_Pickle.skip_string",
+          "status": "symbol_extra_in_comparison",
+          "baseline_signature": null,
+          "comparison_signature": "def skip_string(self)"
+        },
+        {
+          "qualified_name": "decode_navigation_entry",
+          "status": "logic_changed",
+          "baseline_signature": "def decode_navigation_entry(payload)",
+          "comparison_signature": "def decode_navigation_entry(payload)"
+        }
+      ]
     },
     {
       "logical_path": "scripts/sqlcipher_decrypt.py",
@@ -2535,6 +2609,16 @@
       "logical_path": "scripts/webkit_media_cache.py",
       "status": "file_missing_from_comparison",
       "baseline_physical": "scripts/webkit_media_cache.py",
+      "comparison_physical": null,
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
+      "logical_path": "scripts/whatsapp_template.py",
+      "status": "file_missing_from_comparison",
+      "baseline_physical": "scripts/whatsapp_template.py",
       "comparison_physical": null,
       "baseline_parse_error": null,
       "comparison_parse_error": null,

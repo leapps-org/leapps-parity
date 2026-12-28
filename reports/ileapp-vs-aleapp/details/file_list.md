@@ -15,8 +15,10 @@
 | `scripts/html_parts.py` | logic_changed | `scripts/html_parts.py` | `scripts/html_parts.py` |
 | `scripts/ilapfuncs.py` | logic_changed | `scripts/ilapfuncs.py` | `scripts/ilapfuncs.py` |
 | `scripts/modules_to_exclude.py` | logic_changed | `scripts/modules_to_exclude.py` | `scripts/modules_to_exclude.py` |
+| `scripts/raw_image.py` | logic_changed | `scripts/raw_image.py` | `scripts/raw_image.py` |
 | `scripts/report.py` | logic_changed | `scripts/report.py` | `scripts/report.py` |
 | `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` |
+| `scripts/snss_parser.py` | logic_changed | `scripts/snss_parser.py` | `scripts/snss_parser.py` |
 | `scripts/version_info.py` | logic_changed | `scripts/version_info.py` | `scripts/version_info.py` |
 | `scripts/biome_stream_records.py` | file_missing_from_comparison | `scripts/biome_stream_records.py` | `—` |
 | `scripts/bluetooth_le_wal.py` | file_missing_from_comparison | `scripts/bluetooth_le_wal.py` | `—` |
@@ -24,9 +26,11 @@
 | `scripts/life360_common.py` | file_missing_from_comparison | `scripts/life360_common.py` | `—` |
 | `scripts/life360_recovery.py` | file_missing_from_comparison | `scripts/life360_recovery.py` | `—` |
 | `scripts/log_filter.py` | file_missing_from_comparison | `scripts/log_filter.py` | `—` |
+| `scripts/photos_library.py` | file_missing_from_comparison | `scripts/photos_library.py` | `—` |
 | `scripts/sms_deep.py` | file_missing_from_comparison | `scripts/sms_deep.py` | `—` |
 | `scripts/webkit_helpers.py` | file_missing_from_comparison | `scripts/webkit_helpers.py` | `—` |
 | `scripts/webkit_media_cache.py` | file_missing_from_comparison | `scripts/webkit_media_cache.py` | `—` |
+| `scripts/whatsapp_template.py` | file_missing_from_comparison | `scripts/whatsapp_template.py` | `—` |
 | `scripts/android_boot_reason.py` | file_extra_in_comparison | `—` | `scripts/android_boot_reason.py` |
 | `scripts/android_memory/__init__.py` | file_extra_in_comparison | `—` | `scripts/android_memory/__init__.py` |
 | `scripts/android_memory/app_search_index.py` | file_extra_in_comparison | `—` | `scripts/android_memory/app_search_index.py` |
@@ -115,12 +119,14 @@
 | `leapp_functions/app/gui/results.py` | same | `leapp_functions/app/gui/results.py` | `leapp_functions/app/gui/results.py` |
 | `leapp_functions/app/gui/review.py` | same | `leapp_functions/app/gui/review.py` | `leapp_functions/app/gui/review.py` |
 | `leapp_functions/app/gui/run.py` | same | `leapp_functions/app/gui/run.py` | `leapp_functions/app/gui/run.py` |
+| `leapp_functions/app/gui/scale.py` | same | `leapp_functions/app/gui/scale.py` | `leapp_functions/app/gui/scale.py` |
 | `leapp_functions/app/gui/settings.py` | same | `leapp_functions/app/gui/settings.py` | `leapp_functions/app/gui/settings.py` |
 | `leapp_functions/app/gui/source.py` | same | `leapp_functions/app/gui/source.py` | `leapp_functions/app/gui/source.py` |
 | `leapp_functions/app/gui/status_bar.py` | same | `leapp_functions/app/gui/status_bar.py` | `leapp_functions/app/gui/status_bar.py` |
 | `leapp_functions/app/gui/steps.py` | same | `leapp_functions/app/gui/steps.py` | `leapp_functions/app/gui/steps.py` |
 | `leapp_functions/app/gui/themes.py` | same | `leapp_functions/app/gui/themes.py` | `leapp_functions/app/gui/themes.py` |
 | `leapp_functions/app/gui/window_area.py` | same | `leapp_functions/app/gui/window_area.py` | `leapp_functions/app/gui/window_area.py` |
+| `leapp_functions/app/heic_check.py` | same | `leapp_functions/app/heic_check.py` | `leapp_functions/app/heic_check.py` |
 | `leapp_functions/app/history.py` | same | `leapp_functions/app/history.py` | `leapp_functions/app/history.py` |
 | `leapp_functions/app/input_type.py` | same | `leapp_functions/app/input_type.py` | `leapp_functions/app/input_type.py` |
 | `leapp_functions/app/new_run.py` | same | `leapp_functions/app/new_run.py` | `leapp_functions/app/new_run.py` |
@@ -161,9 +167,7 @@
 | `scripts/lavafuncs.py` | same | `scripts/lavafuncs.py` | `scripts/lavafuncs.py` |
 | `scripts/mmkv_parser.py` | same | `scripts/mmkv_parser.py` | `scripts/mmkv_parser.py` |
 | `scripts/plugin_loader.py` | same | `scripts/plugin_loader.py` | `scripts/plugin_loader.py` |
-| `scripts/raw_image.py` | same | `scripts/raw_image.py` | `scripts/raw_image.py` |
 | `scripts/realm_parser.py` | same | `scripts/realm_parser.py` | `scripts/realm_parser.py` |
-| `scripts/snss_parser.py` | same | `scripts/snss_parser.py` | `scripts/snss_parser.py` |
 | `scripts/sqlcipher_decrypt.py` | same | `scripts/sqlcipher_decrypt.py` | `scripts/sqlcipher_decrypt.py` |
 | `scripts/sqlite_journal.py` | same | `scripts/sqlite_journal.py` | `scripts/sqlite_journal.py` |
 | `scripts/sqlite_wal.py` | same | `scripts/sqlite_wal.py` | `scripts/sqlite_wal.py` |

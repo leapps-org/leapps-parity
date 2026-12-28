@@ -1,24 +1,24 @@
 # LEAPP Parity Report
 
-![Parity summary](parity.1797885095.svg)
+![Parity summary](parity.1798494390.svg)
 
 ## Scan metadata
 
-- **Generated**: 2026-12-21T20:31:35.665545+00:00
+- **Generated**: 2026-12-28T21:46:30.251130+00:00
 - **Baseline**: `ileapp`
 - **Comparison**: `aleapp`
 
-- **ileapp**: `5a65d49a1f1d` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
-- **aleapp**: `15e19d88e946` on `main` ([https://github.com/abrignoni/aLEAPP.git](https://github.com/abrignoni/aLEAPP.git))
+- **ileapp**: `f2f646cb46c2` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
+- **aleapp**: `006a7d2405cb` on `main` ([https://github.com/abrignoni/aLEAPP.git](https://github.com/abrignoni/aLEAPP.git))
 
 ## Overall counts
 
 | Metric | Count |
 |---|---:|
-| Files scanned (union) | 169 |
+| Files scanned (union) | 173 |
 | Same | 73 |
-| Changed (logic/file) | 14 |
-| Missing from comparison | 9 |
+| Changed (logic/file) | 16 |
+| Missing from comparison | 11 |
 | Extra in comparison | 56 |
 | Expected repo-specific | 17 |
 | Parse errors | 0 |
@@ -29,8 +29,8 @@
 | Status | Count |
 |---|---:|
 | same | 73 |
-| logic_changed | 14 |
-| file_missing_from_comparison | 9 |
+| logic_changed | 16 |
+| file_missing_from_comparison | 11 |
 | file_extra_in_comparison | 56 |
 | expected_repo_specific | 17 |
 
@@ -38,14 +38,14 @@
 
 | Status | Count |
 |---|---:|
-| symbol_missing_from_comparison | 63 |
-| symbol_extra_in_comparison | 41 |
-| signature_changed | 4 |
-| logic_changed | 22 |
+| symbol_missing_from_comparison | 64 |
+| symbol_extra_in_comparison | 42 |
+| signature_changed | 5 |
+| logic_changed | 26 |
 
 ## All compared files
 
-169 file(s). See [details/file_list.md](details/file_list.md).
+173 file(s). See [details/file_list.md](details/file_list.md).
 
 ## Import dependency gaps
 
@@ -74,21 +74,21 @@ Baseline files that import modules missing from the comparison repo (for example
 | `scripts/chromium_sync_data.py` | logic_changed | `scripts/chromium_sync_data.py` | `scripts/chromium_sync_data.py` |
 | `scripts/context.py` | logic_changed | `scripts/context.py` | `scripts/context.py` | (7 symbol diffs)
 | `scripts/html_parts.py` | logic_changed | `scripts/html_parts.py` | `scripts/html_parts.py` |
-| `scripts/ilapfuncs.py` | logic_changed | `scripts/ilapfuncs.py` | `scripts/ilapfuncs.py` | (47 symbol diffs)
+| `scripts/ilapfuncs.py` | logic_changed | `scripts/ilapfuncs.py` | `scripts/ilapfuncs.py` | (48 symbol diffs)
 | `scripts/modules_to_exclude.py` | logic_changed | `scripts/modules_to_exclude.py` | `scripts/modules_to_exclude.py` |
+| `scripts/raw_image.py` | logic_changed | `scripts/raw_image.py` | `scripts/raw_image.py` | (2 symbol diffs)
 | `scripts/report.py` | logic_changed | `scripts/report.py` | `scripts/report.py` | (3 symbol diffs)
-| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (14 symbol diffs)
+| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (16 symbol diffs)
+| `scripts/snss_parser.py` | logic_changed | `scripts/snss_parser.py` | `scripts/snss_parser.py` | (2 symbol diffs)
 | `scripts/version_info.py` | logic_changed | `scripts/version_info.py` | `scripts/version_info.py` |
 | `scripts/biome_stream_records.py` | file_missing_from_comparison | `scripts/biome_stream_records.py` | `—` |
 | `scripts/findmy_cache.py` | file_missing_from_comparison | `scripts/findmy_cache.py` | `—` |
 | `scripts/bluetooth_le_wal.py` | file_missing_from_comparison | `scripts/bluetooth_le_wal.py` | `—` |
 | `scripts/life360_common.py` | file_missing_from_comparison | `scripts/life360_common.py` | `—` |
-| `scripts/life360_recovery.py` | file_missing_from_comparison | `scripts/life360_recovery.py` | `—` |
-| `scripts/log_filter.py` | file_missing_from_comparison | `scripts/log_filter.py` | `—` |
 
 ## Changed logic files
 
-14 file(s). See [details/changed_logic.md](details/changed_logic.md).
+16 file(s). See [details/changed_logic.md](details/changed_logic.md).
 
 <details>
 <summary>Preview</summary>
@@ -138,7 +138,7 @@ Baseline files that import modules missing from the comparison repo (for example
 
 ## Missing files
 
-9 file(s). See [details/missing_files.md](details/missing_files.md).
+11 file(s). See [details/missing_files.md](details/missing_files.md).
 
 <details>
 <summary>Preview</summary>
@@ -149,9 +149,11 @@ Baseline files that import modules missing from the comparison repo (for example
 - `scripts/life360_common.py` (baseline: `scripts/life360_common.py`)
 - `scripts/life360_recovery.py` (baseline: `scripts/life360_recovery.py`)
 - `scripts/log_filter.py` (baseline: `scripts/log_filter.py`)
+- `scripts/photos_library.py` (baseline: `scripts/photos_library.py`)
 - `scripts/sms_deep.py` (baseline: `scripts/sms_deep.py`)
 - `scripts/webkit_helpers.py` (baseline: `scripts/webkit_helpers.py`)
 - `scripts/webkit_media_cache.py` (baseline: `scripts/webkit_media_cache.py`)
+- `scripts/whatsapp_template.py` (baseline: `scripts/whatsapp_template.py`)
 
 </details>
 
@@ -202,4 +204,4 @@ _None._
 
 ## Signature changes
 
-4 symbol(s). See [details/signature_changes.md](details/signature_changes.md).
+5 symbol(s). See [details/signature_changes.md](details/signature_changes.md).

@@ -13,3 +13,4 @@
 - `scripts/findmy_cache.py` imports `scripts.ios_keychain:active_keychain_path` → missing `scripts/ios_keychain.py`
 - `scripts/findmy_cache.py` imports `scripts.ios_keychain:find_keychain_secrets` → missing `scripts/ios_keychain.py`
 - `scripts/unifiedlogs.py` imports `scripts.log_filter:accelerate_query` → missing `scripts/log_filter.py`
+- `scripts/whatsapp_template.py` imports `scripts.blackboxprotobuf.lib.types.varint:decode_varint` → missing `scripts/blackboxprotobuf/lib/types/varint.py`

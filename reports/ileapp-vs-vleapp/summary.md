@@ -1,36 +1,36 @@
 # LEAPP Parity Report
 
-![Parity summary](parity.1797885197.svg)
+![Parity summary](parity.1798494498.svg)
 
 ## Scan metadata
 
-- **Generated**: 2026-12-21T20:33:17.195094+00:00
+- **Generated**: 2026-12-28T21:48:18.453622+00:00
 - **Baseline**: `ileapp`
 - **Comparison**: `vleapp`
 
-- **ileapp**: `5a65d49a1f1d` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
-- **vleapp**: `0c160bcfec8a` on `main` ([https://github.com/abrignoni/VLEAPP.git](https://github.com/abrignoni/VLEAPP.git))
+- **ileapp**: `f2f646cb46c2` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
+- **vleapp**: `9464aefd5546` on `main` ([https://github.com/abrignoni/VLEAPP.git](https://github.com/abrignoni/VLEAPP.git))
 
 ## Overall counts
 
 | Metric | Count |
 |---|---:|
-| Files scanned (union) | 119 |
-| Same | 58 |
+| Files scanned (union) | 123 |
+| Same | 60 |
 | Changed (logic/file) | 13 |
-| Missing from comparison | 14 |
+| Missing from comparison | 16 |
 | Extra in comparison | 6 |
 | Expected repo-specific | 28 |
 | Parse errors | 0 |
-| Import dependency gaps | 13 |
+| Import dependency gaps | 14 |
 
 ## File-level summary
 
 | Status | Count |
 |---|---:|
-| same | 58 |
+| same | 60 |
 | logic_changed | 13 |
-| file_missing_from_comparison | 14 |
+| file_missing_from_comparison | 16 |
 | file_extra_in_comparison | 6 |
 | expected_repo_specific | 28 |
 
@@ -39,19 +39,19 @@
 | Status | Count |
 |---|---:|
 | symbol_missing_from_comparison | 37 |
-| symbol_extra_in_comparison | 23 |
-| signature_changed | 3 |
+| symbol_extra_in_comparison | 24 |
+| signature_changed | 4 |
 | logic_changed | 33 |
 
 ## All compared files
 
-119 file(s). See [details/file_list.md](details/file_list.md).
+123 file(s). See [details/file_list.md](details/file_list.md).
 
 ## Import dependency gaps
 
 Baseline files that import modules missing from the comparison repo (for example `ilapfuncs.py` → `context.py`).
 
-13 gap(s). See [details/import_dependency_gaps.md](details/import_dependency_gaps.md).
+14 gap(s). See [details/import_dependency_gaps.md](details/import_dependency_gaps.md).
 
 | Baseline file | Import | Missing in comparison |
 |---|---|---|
@@ -68,6 +68,7 @@ Baseline files that import modules missing from the comparison repo (for example
 | `scripts/findmy_cache.py` | `scripts.ios_keychain:active_keychain_path` | `scripts/ios_keychain.py` |
 | `scripts/findmy_cache.py` | `scripts.ios_keychain:find_keychain_secrets` | `scripts/ios_keychain.py` |
 | `scripts/unifiedlogs.py` | `scripts.log_filter:accelerate_query` | `scripts/log_filter.py` |
+| `scripts/whatsapp_template.py` | `scripts.blackboxprotobuf.lib.types.varint:decode_varint` | `scripts/blackboxprotobuf/lib/types/varint.py` |
 
 ## Top mismatches
 
@@ -80,19 +81,19 @@ Baseline files that import modules missing from the comparison repo (for example
 | `scripts/artifact_report.py` | logic_changed | `scripts/artifact_report.py` | `scripts/artifact_report.py` | (2 symbol diffs)
 | `scripts/context.py` | logic_changed | `scripts/context.py` | `scripts/context.py` | (7 symbol diffs)
 | `scripts/html_parts.py` | logic_changed | `scripts/html_parts.py` | `scripts/html_parts.py` |
-| `scripts/ilapfuncs.py` | logic_changed | `scripts/ilapfuncs.py` | `scripts/ilapfuncs.py` | (26 symbol diffs)
+| `scripts/ilapfuncs.py` | logic_changed | `scripts/ilapfuncs.py` | `scripts/ilapfuncs.py` | (27 symbol diffs)
 | `scripts/lavafuncs.py` | logic_changed | `scripts/lavafuncs.py` | `scripts/lavafuncs.py` | (12 symbol diffs)
 | `scripts/modules_to_exclude.py` | logic_changed | `scripts/modules_to_exclude.py` | `scripts/modules_to_exclude.py` |
 | `scripts/report.py` | logic_changed | `scripts/report.py` | `scripts/report.py` | (3 symbol diffs)
-| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (17 symbol diffs)
+| `scripts/search_files.py` | logic_changed | `scripts/search_files.py` | `scripts/search_files.py` | (18 symbol diffs)
 | `scripts/version_info.py` | logic_changed | `scripts/version_info.py` | `scripts/version_info.py` | (1 symbol diffs)
 | `scripts/biome_stream_records.py` | file_missing_from_comparison | `scripts/biome_stream_records.py` | `—` |
 | `scripts/findmy_cache.py` | file_missing_from_comparison | `scripts/findmy_cache.py` | `—` |
+| `scripts/whatsapp_template.py` | file_missing_from_comparison | `scripts/whatsapp_template.py` | `—` |
 | `scripts/bluetooth_le_wal.py` | file_missing_from_comparison | `scripts/bluetooth_le_wal.py` | `—` |
 | `scripts/chromium_sync_data.py` | file_missing_from_comparison | `scripts/chromium_sync_data.py` | `—` |
 | `scripts/hive_parser.py` | file_missing_from_comparison | `scripts/hive_parser.py` | `—` |
 | `scripts/life360_common.py` | file_missing_from_comparison | `scripts/life360_common.py` | `—` |
-| `scripts/life360_recovery.py` | file_missing_from_comparison | `scripts/life360_recovery.py` | `—` |
 
 ## Changed logic files
 
@@ -146,7 +147,7 @@ Baseline files that import modules missing from the comparison repo (for example
 
 ## Missing files
 
-14 file(s). See [details/missing_files.md](details/missing_files.md).
+16 file(s). See [details/missing_files.md](details/missing_files.md).
 
 <details>
 <summary>Preview</summary>
@@ -160,11 +161,13 @@ Baseline files that import modules missing from the comparison repo (for example
 - `scripts/life360_recovery.py` (baseline: `scripts/life360_recovery.py`)
 - `scripts/log_filter.py` (baseline: `scripts/log_filter.py`)
 - `scripts/mmkv_parser.py` (baseline: `scripts/mmkv_parser.py`)
+- `scripts/photos_library.py` (baseline: `scripts/photos_library.py`)
 - `scripts/sms_deep.py` (baseline: `scripts/sms_deep.py`)
 - `scripts/snss_parser.py` (baseline: `scripts/snss_parser.py`)
 - `scripts/vendor/c2pareader.py` (baseline: `scripts/vendor/c2pareader.py`)
 - `scripts/webkit_helpers.py` (baseline: `scripts/webkit_helpers.py`)
 - `scripts/webkit_media_cache.py` (baseline: `scripts/webkit_media_cache.py`)
+- `scripts/whatsapp_template.py` (baseline: `scripts/whatsapp_template.py`)
 
 </details>
 
@@ -215,4 +218,4 @@ _None._
 
 ## Signature changes
 
-3 symbol(s). See [details/signature_changes.md](details/signature_changes.md).
+4 symbol(s). See [details/signature_changes.md](details/signature_changes.md).

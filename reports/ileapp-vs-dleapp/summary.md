@@ -1,36 +1,36 @@
 # LEAPP Parity Report
 
-![Parity summary](parity.1797885248.svg)
+![Parity summary](parity.1798494552.svg)
 
 ## Scan metadata
 
-- **Generated**: 2026-12-21T20:34:08.486210+00:00
+- **Generated**: 2026-12-28T21:49:12.107663+00:00
 - **Baseline**: `ileapp`
 - **Comparison**: `dleapp`
 
-- **ileapp**: `5a65d49a1f1d` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
-- **dleapp**: `9c3e5e54fd68` on `main` ([https://github.com/abrignoni/DLEAPP.git](https://github.com/abrignoni/DLEAPP.git))
+- **ileapp**: `f2f646cb46c2` on `main` ([https://github.com/abrignoni/iLEAPP.git](https://github.com/abrignoni/iLEAPP.git))
+- **dleapp**: `dd03a0907a65` on `main` ([https://github.com/abrignoni/DLEAPP.git](https://github.com/abrignoni/DLEAPP.git))
 
 ## Overall counts
 
 | Metric | Count |
 |---|---:|
-| Files scanned (union) | 208 |
-| Same | 61 |
+| Files scanned (union) | 212 |
+| Same | 63 |
 | Changed (logic/file) | 13 |
-| Missing from comparison | 13 |
+| Missing from comparison | 15 |
 | Extra in comparison | 92 |
 | Expected repo-specific | 29 |
 | Parse errors | 0 |
-| Import dependency gaps | 13 |
+| Import dependency gaps | 14 |
 
 ## File-level summary
 
 | Status | Count |
 |---|---:|
-| same | 61 |
+| same | 63 |
 | logic_changed | 13 |
-| file_missing_from_comparison | 13 |
+| file_missing_from_comparison | 15 |
 | file_extra_in_comparison | 92 |
 | expected_repo_specific | 29 |
 
@@ -40,18 +40,18 @@
 |---|---:|
 | symbol_missing_from_comparison | 40 |
 | symbol_extra_in_comparison | 34 |
-| signature_changed | 1 |
+| signature_changed | 2 |
 | logic_changed | 35 |
 
 ## All compared files
 
-208 file(s). See [details/file_list.md](details/file_list.md).
+212 file(s). See [details/file_list.md](details/file_list.md).
 
 ## Import dependency gaps
 
 Baseline files that import modules missing from the comparison repo (for example `ilapfuncs.py` → `context.py`).
 
-13 gap(s). See [details/import_dependency_gaps.md](details/import_dependency_gaps.md).
+14 gap(s). See [details/import_dependency_gaps.md](details/import_dependency_gaps.md).
 
 | Baseline file | Import | Missing in comparison |
 |---|---|---|
@@ -68,6 +68,7 @@ Baseline files that import modules missing from the comparison repo (for example
 | `scripts/findmy_cache.py` | `scripts.ios_keychain:active_keychain_path` | `scripts/ios_keychain.py` |
 | `scripts/findmy_cache.py` | `scripts.ios_keychain:find_keychain_secrets` | `scripts/ios_keychain.py` |
 | `scripts/unifiedlogs.py` | `scripts.log_filter:accelerate_query` | `scripts/log_filter.py` |
+| `scripts/whatsapp_template.py` | `scripts.blackboxprotobuf.lib.types.varint:decode_varint` | `scripts/blackboxprotobuf/lib/types/varint.py` |
 
 ## Top mismatches
 
@@ -80,7 +81,7 @@ Baseline files that import modules missing from the comparison repo (for example
 | `packaging/entrypoint.py` | logic_changed | `packaging/entrypoint.py` | `packaging/entrypoint.py` | (1 symbol diffs)
 | `scripts/context.py` | logic_changed | `scripts/context.py` | `scripts/context.py` | (9 symbol diffs)
 | `scripts/html_parts.py` | logic_changed | `scripts/html_parts.py` | `scripts/html_parts.py` |
-| `scripts/ilapfuncs.py` | logic_changed | `scripts/ilapfuncs.py` | `scripts/ilapfuncs.py` | (35 symbol diffs)
+| `scripts/ilapfuncs.py` | logic_changed | `scripts/ilapfuncs.py` | `scripts/ilapfuncs.py` | (36 symbol diffs)
 | `scripts/lavafuncs.py` | logic_changed | `scripts/lavafuncs.py` | `scripts/lavafuncs.py` | (12 symbol diffs)
 | `scripts/modules_to_exclude.py` | logic_changed | `scripts/modules_to_exclude.py` | `scripts/modules_to_exclude.py` |
 | `scripts/report.py` | logic_changed | `scripts/report.py` | `scripts/report.py` | (2 symbol diffs)
@@ -88,11 +89,11 @@ Baseline files that import modules missing from the comparison repo (for example
 | `scripts/version_info.py` | logic_changed | `scripts/version_info.py` | `scripts/version_info.py` | (1 symbol diffs)
 | `scripts/biome_stream_records.py` | file_missing_from_comparison | `scripts/biome_stream_records.py` | `—` |
 | `scripts/findmy_cache.py` | file_missing_from_comparison | `scripts/findmy_cache.py` | `—` |
+| `scripts/whatsapp_template.py` | file_missing_from_comparison | `scripts/whatsapp_template.py` | `—` |
 | `scripts/bluetooth_le_wal.py` | file_missing_from_comparison | `scripts/bluetooth_le_wal.py` | `—` |
 | `scripts/chromium_sync_data.py` | file_missing_from_comparison | `scripts/chromium_sync_data.py` | `—` |
 | `scripts/hive_parser.py` | file_missing_from_comparison | `scripts/hive_parser.py` | `—` |
 | `scripts/life360_common.py` | file_missing_from_comparison | `scripts/life360_common.py` | `—` |
-| `scripts/life360_recovery.py` | file_missing_from_comparison | `scripts/life360_recovery.py` | `—` |
 
 ## Changed logic files
 
@@ -146,7 +147,7 @@ Baseline files that import modules missing from the comparison repo (for example
 
 ## Missing files
 
-13 file(s). See [details/missing_files.md](details/missing_files.md).
+15 file(s). See [details/missing_files.md](details/missing_files.md).
 
 <details>
 <summary>Preview</summary>
@@ -160,10 +161,12 @@ Baseline files that import modules missing from the comparison repo (for example
 - `scripts/life360_recovery.py` (baseline: `scripts/life360_recovery.py`)
 - `scripts/log_filter.py` (baseline: `scripts/log_filter.py`)
 - `scripts/mmkv_parser.py` (baseline: `scripts/mmkv_parser.py`)
+- `scripts/photos_library.py` (baseline: `scripts/photos_library.py`)
 - `scripts/sms_deep.py` (baseline: `scripts/sms_deep.py`)
 - `scripts/vendor/c2pareader.py` (baseline: `scripts/vendor/c2pareader.py`)
 - `scripts/webkit_helpers.py` (baseline: `scripts/webkit_helpers.py`)
 - `scripts/webkit_media_cache.py` (baseline: `scripts/webkit_media_cache.py`)
+- `scripts/whatsapp_template.py` (baseline: `scripts/whatsapp_template.py`)
 
 </details>
 
@@ -214,4 +217,4 @@ _None._
 
 ## Signature changes
 
-1 symbol(s). See [details/signature_changes.md](details/signature_changes.md).
+2 symbol(s). See [details/signature_changes.md](details/signature_changes.md).

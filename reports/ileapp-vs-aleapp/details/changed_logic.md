@@ -156,6 +156,12 @@
 
 - module-level logic changed
 
+### `scripts/raw_image.py`
+
+- module-level logic changed
+- only in ileapp: `FileSeekerRaw._is_locked_volume` — `@@def _is_locked_volume(walker, node)`
+- logic changed: `FileSeekerRaw._walk`
+
 ### `scripts/report.py`
 
 - module-level logic changed
@@ -164,6 +170,8 @@
 ### `scripts/search_files.py`
 
 - module-level logic changed
+- logic changed: `FileSeekerBase.__init__`
+- logic changed: `FileSeekerBase.losses`
 - only in ileapp: `FileSeekerItunes` — `class FileSeekerItunes`
 - only in ileapp: `FileSeekerItunes.__init__` — `def __init__(self, directory, data_folder, backup_type, decryption_keys)`
 - only in ileapp: `FileSeekerItunes._matching_keys` — `def _matching_keys(self, filepattern)`
@@ -177,6 +185,12 @@
 - only in ileapp: `check_itunes_backup_status` — `def check_itunes_backup_status(directory, backup_type)`
 - only in ileapp: `get_itunes_backup_encryption` — `def get_itunes_backup_encryption(directory)`
 - only in ileapp: `get_itunes_backup_type` — `def get_itunes_backup_type(directory)`
+
+### `scripts/snss_parser.py`
+
+- module-level logic changed
+- only in aleapp: `_Pickle.skip_string` — `def skip_string(self)`
+- logic changed: `decode_navigation_entry`
 
 ### `scripts/version_info.py`
 

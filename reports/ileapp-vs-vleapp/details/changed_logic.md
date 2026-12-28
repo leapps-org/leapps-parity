@@ -132,6 +132,7 @@
 - only in vleapp: `FileSeekerIva` — `class FileSeekerIva`
 - only in vleapp: `FileSeekerIva.__init__` — `def __init__(self, iva_path, data_folder)`
 - only in vleapp: `FileSeekerIva.cleanup` — `def cleanup(self)`
+- only in vleapp: `FileSeekerIva.losses` — `@@def losses(self)`
 - only in vleapp: `FileSeekerIva.search` — `def search(self, filepattern, return_on_first_hit=..., force=...)`
 - only in ileapp: `_backup_file_plaintext` — `def _backup_file_plaintext(decrypted_contents, manifest_size, relative_path)`
 - only in ileapp: `_manifest_times` — `def _manifest_times(metadata)`

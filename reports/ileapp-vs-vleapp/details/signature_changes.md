@@ -14,6 +14,13 @@
 | Baseline | `def write_artifact_data_table(self, data_headers, data_list, source_path, write_total=..., write_location=..., html_escape=..., cols_repeated_at_bottom=..., table_responsive=..., table_style=..., table_id=..., html_no_escape=..., row_count=..., row_limit=..., full_data_locations=..., html_multiline=...)` |
 | Comparison | `def write_artifact_data_table(self, data_headers, data_list, source_path, write_total=..., write_location=..., html_escape=..., cols_repeated_at_bottom=..., table_responsive=..., table_style=..., table_id=..., html_no_escape=..., row_count=..., row_limit=..., full_data_locations=...)` |
 
+### `scripts/ilapfuncs.py` — `kmlgen`
+
+| | Signature |
+|:---|:---|
+| Baseline | `def kmlgen(report_folder, kmlactivity, data_list, data_headers, kml_columns=...)` |
+| Comparison | `def kmlgen(report_folder, kmlactivity, data_list, data_headers)` |
+
 ### `scripts/report.py` — `generate_key_val_table_without_headings`
 
 | | Signature |

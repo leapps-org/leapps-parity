@@ -25,6 +25,7 @@
 | `scripts/life360_recovery.py` | file_missing_from_comparison | `scripts/life360_recovery.py` | `—` |
 | `scripts/log_filter.py` | file_missing_from_comparison | `scripts/log_filter.py` | `—` |
 | `scripts/mmkv_parser.py` | file_missing_from_comparison | `scripts/mmkv_parser.py` | `—` |
+| `scripts/photos_library.py` | file_missing_from_comparison | `scripts/photos_library.py` | `—` |
 | `scripts/sms_deep.py` | file_missing_from_comparison | `scripts/sms_deep.py` | `—` |
 | `scripts/snss_parser.py` | file_missing_from_comparison | `scripts/snss_parser.py` | `—` |
 | `scripts/vendor/c2pareader.py` | file_missing_from_comparison | `scripts/vendor/c2pareader.py` | `—` |
@@ -33,9 +34,13 @@
 | `scripts/vendor/ccl/ccl_simplesnappy.py` | file_missing_from_comparison | `scripts/vendor/ccl/ccl_simplesnappy.py` | `—` |
 | `scripts/webkit_helpers.py` | file_missing_from_comparison | `scripts/webkit_helpers.py` | `—` |
 | `scripts/webkit_media_cache.py` | file_missing_from_comparison | `scripts/webkit_media_cache.py` | `—` |
+| `scripts/whatsapp_template.py` | file_missing_from_comparison | `scripts/whatsapp_template.py` | `—` |
+| `scripts/discord_returns.py` | file_extra_in_comparison | `—` | `scripts/discord_returns.py` |
+| `scripts/facebook_export.py` | file_extra_in_comparison | `—` | `scripts/facebook_export.py` |
 | `scripts/html_body_text.py` | file_extra_in_comparison | `—` | `scripts/html_body_text.py` |
 | `scripts/instagram_media.py` | file_extra_in_comparison | `—` | `scripts/instagram_media.py` |
 | `scripts/meta_records.py` | file_extra_in_comparison | `—` | `scripts/meta_records.py` |
+| `scripts/return_media.py` | file_extra_in_comparison | `—` | `scripts/return_media.py` |
 | `leapp_functions/parsers/apple_atx.py` | expected_repo_specific | `leapp_functions/parsers/apple_atx.py` | `—` |
 | `scripts/alternate_artifacts/appInventory.py` | expected_repo_specific | `scripts/alternate_artifacts/appInventory.py` | `—` |
 | `scripts/blackboxprotobuf/__init__.py` | expected_repo_specific | `scripts/blackboxprotobuf/__init__.py` | `—` |
@@ -78,12 +83,14 @@
 | `leapp_functions/app/gui/results.py` | same | `leapp_functions/app/gui/results.py` | `leapp_functions/app/gui/results.py` |
 | `leapp_functions/app/gui/review.py` | same | `leapp_functions/app/gui/review.py` | `leapp_functions/app/gui/review.py` |
 | `leapp_functions/app/gui/run.py` | same | `leapp_functions/app/gui/run.py` | `leapp_functions/app/gui/run.py` |
+| `leapp_functions/app/gui/scale.py` | same | `leapp_functions/app/gui/scale.py` | `leapp_functions/app/gui/scale.py` |
 | `leapp_functions/app/gui/settings.py` | same | `leapp_functions/app/gui/settings.py` | `leapp_functions/app/gui/settings.py` |
 | `leapp_functions/app/gui/source.py` | same | `leapp_functions/app/gui/source.py` | `leapp_functions/app/gui/source.py` |
 | `leapp_functions/app/gui/status_bar.py` | same | `leapp_functions/app/gui/status_bar.py` | `leapp_functions/app/gui/status_bar.py` |
 | `leapp_functions/app/gui/steps.py` | same | `leapp_functions/app/gui/steps.py` | `leapp_functions/app/gui/steps.py` |
 | `leapp_functions/app/gui/themes.py` | same | `leapp_functions/app/gui/themes.py` | `leapp_functions/app/gui/themes.py` |
 | `leapp_functions/app/gui/window_area.py` | same | `leapp_functions/app/gui/window_area.py` | `leapp_functions/app/gui/window_area.py` |
+| `leapp_functions/app/heic_check.py` | same | `leapp_functions/app/heic_check.py` | `leapp_functions/app/heic_check.py` |
 | `leapp_functions/app/history.py` | same | `leapp_functions/app/history.py` | `leapp_functions/app/history.py` |
 | `leapp_functions/app/input_type.py` | same | `leapp_functions/app/input_type.py` | `leapp_functions/app/input_type.py` |
 | `leapp_functions/app/new_run.py` | same | `leapp_functions/app/new_run.py` | `leapp_functions/app/new_run.py` |

@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-21T20:32:25.518331+00:00",
+  "generated_at": "2026-12-28T21:47:23.839159+00:00",
   "baseline": "ileapp",
   "comparison": "rleapp",
   "repos": {
     "ileapp": {
       "url": "https://github.com/abrignoni/iLEAPP.git",
       "branch": "main",
-      "commit": "5a65d49a1f1d6dae0e959120e461d2f7d673abfb",
+      "commit": "f2f646cb46c2396d0cee88c4d30ed2c156ec9b21",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/ileapp"
     },
     "rleapp": {
       "url": "https://github.com/abrignoni/RLEAPP.git",
       "branch": "main",
-      "commit": "89ef4530051a4c0c7d8fb955a31341dfb70b82d3",
+      "commit": "7eda17ab406df3ae8ffb34d53bd9d292fb9b3e8c",
       "path": "/home/runner/work/leapps-parity/leapps-parity/.work/repos/rleapp"
     }
   },
   "counts": {
-    "files_total": 115,
-    "import_dependency_gaps": 14,
+    "files_total": 122,
+    "import_dependency_gaps": 15,
     "expected_repo_specific": 27,
-    "file_extra_in_comparison": 3,
-    "file_missing_from_comparison": 17,
+    "file_extra_in_comparison": 6,
+    "file_missing_from_comparison": 19,
     "logic_changed": 34,
-    "same": 56,
-    "signature_changed": 1,
+    "same": 58,
+    "signature_changed": 2,
     "symbol_extra_in_comparison": 7,
     "symbol_missing_from_comparison": 36
   },
@@ -112,6 +112,12 @@
       "source_physical": "scripts/unifiedlogs.py",
       "import_statement": "scripts.log_filter:accelerate_query",
       "missing_logical_path": "scripts/log_filter.py"
+    },
+    {
+      "source_logical_path": "scripts/whatsapp_template.py",
+      "source_physical": "scripts/whatsapp_template.py",
+      "import_statement": "scripts.blackboxprotobuf.lib.types.varint:decode_varint",
+      "missing_logical_path": "scripts/blackboxprotobuf/lib/types/varint.py"
     }
   ],
   "files": [
@@ -266,6 +272,16 @@
       "symbol_diffs": []
     },
     {
+      "logical_path": "leapp_functions/app/gui/scale.py",
+      "status": "same",
+      "baseline_physical": "leapp_functions/app/gui/scale.py",
+      "comparison_physical": "leapp_functions/app/gui/scale.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
       "logical_path": "leapp_functions/app/gui/settings.py",
       "status": "same",
       "baseline_physical": "leapp_functions/app/gui/settings.py",
@@ -320,6 +336,16 @@
       "status": "same",
       "baseline_physical": "leapp_functions/app/gui/window_area.py",
       "comparison_physical": "leapp_functions/app/gui/window_area.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
+      "logical_path": "leapp_functions/app/heic_check.py",
+      "status": "same",
+      "baseline_physical": "leapp_functions/app/heic_check.py",
+      "comparison_physical": "leapp_functions/app/heic_check.py",
       "baseline_parse_error": null,
       "comparison_parse_error": null,
       "module_logic_changed": false,
@@ -893,6 +919,26 @@
       ]
     },
     {
+      "logical_path": "scripts/discord_returns.py",
+      "status": "file_extra_in_comparison",
+      "baseline_physical": null,
+      "comparison_physical": "scripts/discord_returns.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
+      "logical_path": "scripts/facebook_export.py",
+      "status": "file_extra_in_comparison",
+      "baseline_physical": null,
+      "comparison_physical": "scripts/facebook_export.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
       "logical_path": "scripts/filetype.py",
       "status": "same",
       "baseline_physical": "scripts/filetype.py",
@@ -1210,6 +1256,12 @@
           "comparison_signature": null
         },
         {
+          "qualified_name": "kmlgen",
+          "status": "signature_changed",
+          "baseline_signature": "def kmlgen(report_folder, kmlactivity, data_list, data_headers, kml_columns=...)",
+          "comparison_signature": "def kmlgen(report_folder, kmlactivity, data_list, data_headers)"
+        },
+        {
           "qualified_name": "logdevinfo",
           "status": "symbol_extra_in_comparison",
           "baseline_signature": null,
@@ -1415,6 +1467,16 @@
       "symbol_diffs": []
     },
     {
+      "logical_path": "scripts/photos_library.py",
+      "status": "file_missing_from_comparison",
+      "baseline_physical": "scripts/photos_library.py",
+      "comparison_physical": null,
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
       "logical_path": "scripts/plugin_loader.py",
       "status": "same",
       "baseline_physical": "scripts/plugin_loader.py",
@@ -1456,16 +1518,26 @@
         {
           "qualified_name": "create_index_html",
           "status": "logic_changed",
-          "baseline_signature": "def create_index_html(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, nav_list_data, casedata, profile_filename, lava_only, stopped_note=...)",
-          "comparison_signature": "def create_index_html(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, nav_list_data, casedata, profile_filename, lava_only, stopped_note=...)"
+          "baseline_signature": "def create_index_html(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, nav_list_data, casedata, profile_filename, lava_only, stopped_note=..., losses=...)",
+          "comparison_signature": "def create_index_html(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, nav_list_data, casedata, profile_filename, lava_only, stopped_note=..., losses=...)"
         },
         {
           "qualified_name": "generate_report",
           "status": "logic_changed",
-          "baseline_signature": "def generate_report(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, casedata, profile_filename, icons, lava_only, stopped_note=...)",
-          "comparison_signature": "def generate_report(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, casedata, profile_filename, icons, lava_only, stopped_note=...)"
+          "baseline_signature": "def generate_report(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, casedata, profile_filename, icons, lava_only, stopped_note=..., losses=...)",
+          "comparison_signature": "def generate_report(reportfolderbase, time_in_secs, time_hms, extraction_type, image_input_path, casedata, profile_filename, icons, lava_only, stopped_note=..., losses=...)"
         }
       ]
+    },
+    {
+      "logical_path": "scripts/return_media.py",
+      "status": "file_extra_in_comparison",
+      "baseline_physical": null,
+      "comparison_physical": "scripts/return_media.py",
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
     },
     {
       "logical_path": "scripts/search_files.py",
@@ -1737,6 +1809,16 @@
       "logical_path": "scripts/webkit_media_cache.py",
       "status": "file_missing_from_comparison",
       "baseline_physical": "scripts/webkit_media_cache.py",
+      "comparison_physical": null,
+      "baseline_parse_error": null,
+      "comparison_parse_error": null,
+      "module_logic_changed": false,
+      "symbol_diffs": []
+    },
+    {
+      "logical_path": "scripts/whatsapp_template.py",
+      "status": "file_missing_from_comparison",
+      "baseline_physical": "scripts/whatsapp_template.py",
       "comparison_physical": null,
       "baseline_parse_error": null,
       "comparison_parse_error": null,
